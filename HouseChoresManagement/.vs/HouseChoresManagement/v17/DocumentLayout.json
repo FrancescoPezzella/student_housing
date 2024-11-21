@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|d:\\fontys work\\group project s\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|d:\\fontys work\\group project s\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|d:\\fontys work\\group project s\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|d:\\fontys work\\group project s\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,6 +27,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\Properties\\Resources.Designer.cs",
+              "ToolTip": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "HouseChoresManagement\\Properties\\Resources.Designer.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T00:39:23.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Form1.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\Form1.cs",
@@ -34,15 +51,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Form1.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\Form1.cs",
               "ToolTip": "D:\\Fontys work\\Group project S\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Form1.cs",
               "RelativeToolTip": "HouseChoresManagement\\Form1.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "ViewState": "AQIAAAIAAAAAAAAAAIAwwA0AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-17T14:41:14.45Z",
+              "WhenOpened": "2024-11-21T00:28:39.431Z",
               "EditorCaption": ""
             }
           ]

@@ -6,5 +6,10 @@ namespace HouseChoresManagement
         {
             InitializeComponent();
         }
+
+        private void Rules_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
