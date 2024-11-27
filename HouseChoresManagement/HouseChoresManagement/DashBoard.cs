@@ -12,5 +12,11 @@ namespace HouseChoresManagement
             Rules rulesPage = new Rules();
             rulesPage.Show();
         }
+
+        private void aboutUs_Click(object sender, EventArgs e)
+        {
+            AboutUs aboutUsPage = new AboutUs();
+            aboutUsPage.Show();
+        }
     }
 }
