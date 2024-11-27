@@ -9,8 +9,11 @@ namespace HouseChoresManagement
 
         private void Rules_Click(object sender, EventArgs e)
         {
+            this.Close();
+
             Rules rulesPage = new Rules();
             rulesPage.Show();
         }
     }
 }
+

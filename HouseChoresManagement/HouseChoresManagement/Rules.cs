@@ -1,14 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-
-namespace HouseChoresManagement
+﻿namespace HouseChoresManagement
 {
     public partial class Rules : Form
     {
@@ -19,8 +9,18 @@ namespace HouseChoresManagement
 
         private void btReturnToDashboard_Click(object sender, EventArgs e)
         {
+            this.Close();
+
             Dashboard dashBoard = new Dashboard();
             dashBoard.Show();
+        }
+
+        private void btAddRules_Click(object sender, EventArgs e)
+        {
+            this.Close();
+
+            RulesModify rulesModify = new RulesModify();
+            rulesModify.Show();
         }
     }
 }

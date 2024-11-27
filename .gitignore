@@ -2,6 +2,8 @@
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
 
-/HouseChoresManagement/HouseChoresManagement/DashBoard.cs
-
+/bin/
+/obj/
+*.user
+*.suo
 .vs/
