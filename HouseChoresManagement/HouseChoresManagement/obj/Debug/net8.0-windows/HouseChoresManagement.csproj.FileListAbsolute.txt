@@ -17,3 +17,24 @@ D:\Fontys work\Group project S\studenthousingproject\HouseChoresManagement\House
 D:\Fontys work\Group project S\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.pdb
 D:\Fontys work\Group project S\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.genruntimeconfig.cache
 D:\Fontys work\Group project S\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\ref\HouseChoresManagement.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\HouseChoresManagement.exe
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\HouseChoresManagement.deps.json
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\HouseChoresManagement.runtimeconfig.json
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\HouseChoresManagement.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\HouseChoresManagement.pdb
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\MaterialSkin.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.csproj.AssemblyReference.cache
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.Dashboard.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.Properties.Resources.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.Rules.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.csproj.GenerateResource.cache
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.AssemblyInfoInputs.cache
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.AssemblyInfo.cs
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.csproj.CoreCompileInputs.cache
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseCho.7A77BEE6.Up2Date
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\refint\HouseChoresManagement.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.pdb
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.genruntimeconfig.cache
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\ref\HouseChoresManagement.dll
