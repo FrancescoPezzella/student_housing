@@ -4,15 +4,19 @@
     {
         private string[] availableRules;
 
-        public RulesClass() 
-        { 
+        public RulesClass()
+        {
             this.availableRules = new string[10];
         }
         public void AddRule()
-        { }
+        {
+
+        }
 
         public void ChangeRule()
-        { }
+        {
+
+        }
 
     }
 }

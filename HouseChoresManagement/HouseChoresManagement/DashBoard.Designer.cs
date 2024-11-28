@@ -68,18 +68,16 @@
             navbar.Controls.Add(dashboardButton);
             navbar.Dock = DockStyle.Left;
             navbar.Location = new Point(0, 0);
-            navbar.Margin = new Padding(5);
             navbar.Name = "navbar";
-            navbar.Size = new Size(302, 923);
+            navbar.Size = new Size(186, 577);
             navbar.TabIndex = 0;
             // 
             // pnlButtons
             // 
             pnlButtons.BackColor = Color.FromArgb(0, 126, 249);
-            pnlButtons.Location = new Point(0, 402);
-            pnlButtons.Margin = new Padding(5);
+            pnlButtons.Location = new Point(0, 251);
             pnlButtons.Name = "pnlButtons";
-            pnlButtons.Size = new Size(5, 224);
+            pnlButtons.Size = new Size(3, 140);
             pnlButtons.TabIndex = 6;
             // 
             // aboutUs
@@ -88,10 +86,9 @@
             aboutUs.FlatStyle = FlatStyle.Flat;
             aboutUs.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             aboutUs.ForeColor = Color.FromArgb(0, 126, 249);
-            aboutUs.Location = new Point(-5, 570);
-            aboutUs.Margin = new Padding(5);
+            aboutUs.Location = new Point(-3, 356);
             aboutUs.Name = "aboutUs";
-            aboutUs.Size = new Size(302, 46);
+            aboutUs.Size = new Size(186, 29);
             aboutUs.TabIndex = 5;
             aboutUs.Text = "About us";
             aboutUs.UseVisualStyleBackColor = true;
@@ -102,9 +99,8 @@
             panel1.Controls.Add(logo);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
-            panel1.Margin = new Padding(5);
             panel1.Name = "panel1";
-            panel1.Size = new Size(302, 230);
+            panel1.Size = new Size(186, 144);
             panel1.TabIndex = 0;
             // 
             // logo
@@ -112,9 +108,8 @@
             logo.Dock = DockStyle.Fill;
             logo.Image = Properties.Resources.logoHousemate;
             logo.Location = new Point(0, 0);
-            logo.Margin = new Padding(5);
             logo.Name = "logo";
-            logo.Size = new Size(302, 230);
+            logo.Size = new Size(186, 144);
             logo.SizeMode = PictureBoxSizeMode.StretchImage;
             logo.TabIndex = 0;
             logo.TabStop = false;
@@ -125,13 +120,13 @@
             Calendar.FlatStyle = FlatStyle.Flat;
             Calendar.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Calendar.ForeColor = Color.FromArgb(0, 126, 249);
-            Calendar.Location = new Point(-5, 458);
-            Calendar.Margin = new Padding(5);
+            Calendar.Location = new Point(-3, 286);
             Calendar.Name = "Calendar";
-            Calendar.Size = new Size(302, 46);
+            Calendar.Size = new Size(186, 29);
             Calendar.TabIndex = 2;
             Calendar.Text = "Calendar";
             Calendar.UseVisualStyleBackColor = true;
+            Calendar.Click += Calendar_Click;
             // 
             // Rules
             // 
@@ -139,10 +134,9 @@
             Rules.FlatStyle = FlatStyle.Flat;
             Rules.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Rules.ForeColor = Color.FromArgb(0, 126, 249);
-            Rules.Location = new Point(-5, 514);
-            Rules.Margin = new Padding(5);
+            Rules.Location = new Point(-3, 321);
             Rules.Name = "Rules";
-            Rules.Size = new Size(302, 46);
+            Rules.Size = new Size(186, 29);
             Rules.TabIndex = 4;
             Rules.Text = "Rules";
             Rules.UseVisualStyleBackColor = true;
@@ -154,22 +148,21 @@
             dashboardButton.FlatStyle = FlatStyle.Flat;
             dashboardButton.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             dashboardButton.ForeColor = Color.FromArgb(0, 126, 249);
-            dashboardButton.Location = new Point(-5, 402);
-            dashboardButton.Margin = new Padding(5);
+            dashboardButton.Location = new Point(-3, 251);
             dashboardButton.Name = "dashboardButton";
-            dashboardButton.Size = new Size(302, 46);
+            dashboardButton.Size = new Size(186, 29);
             dashboardButton.TabIndex = 1;
             dashboardButton.Text = "Dashboard";
             dashboardButton.UseVisualStyleBackColor = true;
+            dashboardButton.Click += dashboardButton_Click;
             // 
             // pnlPeoplesChores
             // 
             pnlPeoplesChores.BackColor = Color.FromArgb(37, 42, 64);
             pnlPeoplesChores.Controls.Add(pnlPeopleChoresTitle);
-            pnlPeoplesChores.Location = new Point(312, 19);
-            pnlPeoplesChores.Margin = new Padding(5);
+            pnlPeoplesChores.Location = new Point(192, 12);
             pnlPeoplesChores.Name = "pnlPeoplesChores";
-            pnlPeoplesChores.Size = new Size(592, 405);
+            pnlPeoplesChores.Size = new Size(364, 253);
             pnlPeoplesChores.TabIndex = 1;
             // 
             // pnlPeopleChoresTitle
@@ -178,9 +171,8 @@
             pnlPeopleChoresTitle.Controls.Add(lblPeoplesChores);
             pnlPeopleChoresTitle.Dock = DockStyle.Top;
             pnlPeopleChoresTitle.Location = new Point(0, 0);
-            pnlPeopleChoresTitle.Margin = new Padding(5);
             pnlPeopleChoresTitle.Name = "pnlPeopleChoresTitle";
-            pnlPeopleChoresTitle.Size = new Size(592, 56);
+            pnlPeopleChoresTitle.Size = new Size(364, 36);
             pnlPeopleChoresTitle.TabIndex = 0;
             // 
             // lblPeoplesChores
@@ -190,9 +182,8 @@
             lblPeoplesChores.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPeoplesChores.ForeColor = SystemColors.Window;
             lblPeoplesChores.Location = new Point(0, 0);
-            lblPeoplesChores.Margin = new Padding(5, 0, 5, 0);
             lblPeoplesChores.Name = "lblPeoplesChores";
-            lblPeoplesChores.Size = new Size(265, 50);
+            lblPeoplesChores.Size = new Size(162, 31);
             lblPeoplesChores.TabIndex = 0;
             lblPeoplesChores.Text = "People chores";
             // 
@@ -201,10 +192,9 @@
             pnpPersonalChores.BackColor = Color.FromArgb(37, 42, 64);
             pnpPersonalChores.Controls.Add(pnlPersonalChoresTitle);
             pnpPersonalChores.Controls.Add(panel4);
-            pnpPersonalChores.Location = new Point(942, 19);
-            pnpPersonalChores.Margin = new Padding(5);
+            pnpPersonalChores.Location = new Point(580, 12);
             pnpPersonalChores.Name = "pnpPersonalChores";
-            pnpPersonalChores.Size = new Size(583, 405);
+            pnpPersonalChores.Size = new Size(359, 253);
             pnpPersonalChores.TabIndex = 2;
             // 
             // pnlPersonalChoresTitle
@@ -213,9 +203,8 @@
             pnlPersonalChoresTitle.Controls.Add(lblPersonalChores);
             pnlPersonalChoresTitle.Dock = DockStyle.Top;
             pnlPersonalChoresTitle.Location = new Point(0, 0);
-            pnlPersonalChoresTitle.Margin = new Padding(5);
             pnlPersonalChoresTitle.Name = "pnlPersonalChoresTitle";
-            pnlPersonalChoresTitle.Size = new Size(583, 56);
+            pnlPersonalChoresTitle.Size = new Size(359, 36);
             pnlPersonalChoresTitle.TabIndex = 3;
             // 
             // lblPersonalChores
@@ -225,29 +214,26 @@
             lblPersonalChores.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPersonalChores.ForeColor = SystemColors.Window;
             lblPersonalChores.Location = new Point(0, 0);
-            lblPersonalChores.Margin = new Padding(5, 0, 5, 0);
             lblPersonalChores.Name = "lblPersonalChores";
-            lblPersonalChores.Size = new Size(300, 50);
+            lblPersonalChores.Size = new Size(184, 31);
             lblPersonalChores.TabIndex = 0;
             lblPersonalChores.Text = "Personal Chores";
             // 
             // panel4
             // 
             panel4.BackColor = Color.FromArgb(37, 42, 64);
-            panel4.Location = new Point(630, 0);
-            panel4.Margin = new Padding(5);
+            panel4.Location = new Point(388, 0);
             panel4.Name = "panel4";
-            panel4.Size = new Size(621, 397);
+            panel4.Size = new Size(382, 248);
             panel4.TabIndex = 2;
             // 
             // pnlAnnouncements
             // 
             pnlAnnouncements.BackColor = Color.FromArgb(37, 42, 64);
             pnlAnnouncements.Controls.Add(pnlAnnouncementsTitle);
-            pnlAnnouncements.Location = new Point(312, 458);
-            pnlAnnouncements.Margin = new Padding(5);
+            pnlAnnouncements.Location = new Point(192, 286);
             pnlAnnouncements.Name = "pnlAnnouncements";
-            pnlAnnouncements.Size = new Size(1214, 446);
+            pnlAnnouncements.Size = new Size(747, 279);
             pnlAnnouncements.TabIndex = 3;
             // 
             // pnlAnnouncementsTitle
@@ -256,9 +242,8 @@
             pnlAnnouncementsTitle.Controls.Add(lblAnnouncements);
             pnlAnnouncementsTitle.Dock = DockStyle.Top;
             pnlAnnouncementsTitle.Location = new Point(0, 0);
-            pnlAnnouncementsTitle.Margin = new Padding(5);
             pnlAnnouncementsTitle.Name = "pnlAnnouncementsTitle";
-            pnlAnnouncementsTitle.Size = new Size(1214, 66);
+            pnlAnnouncementsTitle.Size = new Size(747, 42);
             pnlAnnouncementsTitle.TabIndex = 0;
             // 
             // lblAnnouncements
@@ -268,27 +253,26 @@
             lblAnnouncements.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblAnnouncements.ForeColor = SystemColors.Window;
             lblAnnouncements.Location = new Point(0, 0);
-            lblAnnouncements.Margin = new Padding(5, 0, 5, 0);
             lblAnnouncements.Name = "lblAnnouncements";
-            lblAnnouncements.Size = new Size(303, 50);
+            lblAnnouncements.Size = new Size(189, 31);
             lblAnnouncements.TabIndex = 0;
             lblAnnouncements.Text = "Announcements";
             // 
             // Dashboard
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(46, 51, 73);
-            ClientSize = new Size(1545, 923);
+            ClientSize = new Size(951, 577);
             Controls.Add(pnlAnnouncements);
             Controls.Add(pnpPersonalChores);
             Controls.Add(pnlPeoplesChores);
             Controls.Add(navbar);
             FormBorderStyle = FormBorderStyle.None;
-            Margin = new Padding(5);
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Dashboard";
+            Load += Dashboard_Load;
             navbar.ResumeLayout(false);
             panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)logo).EndInit();
