@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HouseChoresManagement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+338fedbfc517477414cbbe7ae5239fb4f6962bd3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9af08b2b5cc0fbcbf430d0c3238e59028d85c0b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("HouseChoresManagement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HouseChoresManagement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

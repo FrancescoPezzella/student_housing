@@ -110,3 +110,7 @@ D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChores
 D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.pdb
 D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.genruntimeconfig.cache
 D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\ref\HouseChoresManagement.dll
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.AboutUs.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.Appointments.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.CalendarForm.resources
+C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.RulesModify.resources
