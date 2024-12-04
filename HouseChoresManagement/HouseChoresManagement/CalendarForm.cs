@@ -48,6 +48,7 @@
                 Location = new Point(700, 10)
             };
             rightArrowButton.Click += NavigateNext;
+           
 
             headerLabel = new Label
             {
@@ -78,26 +79,36 @@
         }
         private void NavigatePrevious(object sender, EventArgs e)
         {
-            current_month--;
-            if (current_month < 1)
+            if (current_month == 1)
             {
                 current_month = 12;
                 current_year--;
             }
+            else
+            {
+                current_month--;
+            }
+            
             PopulateCalendar(current_year, current_month);
         }
         private void NavigateNext(object sender, EventArgs e)
         {
-            current_month++;
-            if (current_month > 12)
+            if (current_month == 12)
             {
                 current_month = 1;
                 current_year++;
             }
+            else
+            {
+                current_month++;
+            }
+            
             PopulateCalendar(current_year, current_month);
         }
         private void PopulateCalendar(int year, int month)
         {
+            calendar.SuspendLayout();
+
             headerLabel.Text = $"{new DateTime(year, month, 1):MMMM yyyy}";
             calendar.Controls.Clear();
 
@@ -155,7 +166,7 @@
                 }
                 calendar.Controls.Add(dayLabel);
             }
-
+            calendar.ResumeLayout();
         }
         private void CalendarForm_Load(object sender, EventArgs e)
         {
