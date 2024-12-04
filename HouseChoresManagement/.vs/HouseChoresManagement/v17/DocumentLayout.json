@@ -7,19 +7,19 @@
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\danie\\onedrive\\desktop\\student_housing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\danie\\onedrive\\desktop\\student_housing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\danie\\onedrive\\desktop\\student_housing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\housechoresmanagement\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -42,8 +42,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalendarForm.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\CalendarForm.cs",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\CalendarForm.cs*",
+              "RelativeToolTip": "HouseChoresManagement\\CalendarForm.cs*",
+              "ViewState": "AQIAADAAAAAAAAAAAAAYwGwAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T07:57:54.164Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -52,47 +65,34 @@
               "RelativeDocumentMoniker": "HouseChoresManagement\\Appointments.cs",
               "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Appointments.cs",
               "RelativeToolTip": "HouseChoresManagement\\Appointments.cs",
-              "ViewState": "AQIAAAIAAAAAAAAAAAAAwA0AAAAKAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAFAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-28T09:13:25.062Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "DashBoard.cs [Design]",
               "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\DashBoard.cs",
-              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs [Design]*",
-              "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs [Design]*",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs [Design]",
+              "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-27T10:00:52.467Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "DashBoard.cs",
               "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\DashBoard.cs",
-              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs*",
-              "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs*",
-              "ViewState": "AQIAAAwAAAAAAAAAAAAYwBcAAAAdAAAA",
+              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs",
+              "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAA8wBYAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-27T10:00:52.467Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CalendarForm.cs",
-              "DocumentMoniker": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\CalendarForm.cs",
-              "RelativeDocumentMoniker": "HouseChoresManagement\\CalendarForm.cs",
-              "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\CalendarForm.cs",
-              "RelativeToolTip": "HouseChoresManagement\\CalendarForm.cs",
-              "ViewState": "AQIAAF8AAAAAAAAAAAAuwG4AAAAtAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-27T10:14:43.402Z",
               "EditorCaption": ""
             },
             {
@@ -104,8 +104,7 @@
               "ToolTip": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Appointments.cs [Design]",
               "RelativeToolTip": "HouseChoresManagement\\Appointments.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-28T09:08:10.877Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2024-11-28T09:08:10.877Z"
             },
             {
               "$type": "Document",
