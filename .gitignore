@@ -62,3 +62,6 @@ obj/
 .vs/
 *.suo
 *.json
+*.user
+*.cache
+*.log
