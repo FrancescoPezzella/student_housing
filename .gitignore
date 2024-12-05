@@ -64,6 +64,7 @@ obj/
 *.json
 *.user
 *.cache
+<<<<<<< HEAD
 *.log
 
 
@@ -79,3 +80,6 @@ project.assets.json
 
 # EditorConfig files generated during build
 *.GeneratedMSBuildEditorConfig.editorconfig
+=======
+*.log
+>>>>>>> LogIn/Register
