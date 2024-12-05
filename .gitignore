@@ -62,3 +62,20 @@ obj/
 .vs/
 *.suo
 *.json
+*.user
+*.cache
+*.log
+
+
+# Exclude build artifacts and intermediate files
+bin/
+obj/
+
+# NuGet artifacts
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.cache
+project.assets.json
+
+# EditorConfig files generated during build
+*.GeneratedMSBuildEditorConfig.editorconfig

@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "/+JG4VnRbe0=",
+  "dgSpecHash": "P3vTNABe6tc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aina\\source\\studentHouseProject1\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
+  "projectFilePath": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\aina\\.nuget\\packages\\materialskin.2\\2.3.1\\materialskin.2.2.3.1.nupkg.sha512"
+    "C:\\Users\\MSI Prestige\\.nuget\\packages\\materialskin.2\\2.3.1\\materialskin.2.2.3.1.nupkg.sha512"
   ],
   "logs": []
 }

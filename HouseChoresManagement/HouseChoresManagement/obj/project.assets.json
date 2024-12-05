@@ -41,19 +41,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\aina\\.nuget\\packages\\": {}
+    "C:\\Users\\MSI Prestige\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aina\\source\\studentHouseProject1\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
+      "projectUniqueName": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
       "projectName": "HouseChoresManagement",
-      "projectPath": "C:\\Users\\aina\\source\\studentHouseProject1\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
-      "packagesPath": "C:\\Users\\aina\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\aina\\source\\studentHouseProject1\\HouseChoresManagement\\HouseChoresManagement\\obj\\",
+      "projectPath": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
+      "packagesPath": "C:\\Users\\MSI Prestige\\.nuget\\packages\\",
+      "outputPath": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\aina\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\MSI Prestige\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -108,7 +113,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
