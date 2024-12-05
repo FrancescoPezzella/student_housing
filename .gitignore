@@ -1,9 +1,64 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
+﻿# Ignore .git folder (should not be tracked if recreated)
+.git/
 
-/bin/
-/obj/
+# Ignore build and output directories
+bin/
+obj/
+
+# Ignore user-specific settings
 *.user
 *.suo
+*.vscode/
+*.idea/
+
+# Ignore temporary files and logs
+*.log
+*.tmp
+*.swp
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore backup files
+*.bak
+*.old
+*.orig
+
+# Ignore dependency directories
+node_modules/
+dist/
+
+# Ignore other auto-generated files
+*.exe
+*.dll
+*.pdb
+*.class
+*.pyc
+*.o
+*.out
+
+# Ignore lock files (if conflicts occur often)
+package-lock.json
+yarn.lock
+
+# Additional exclusions
+*.zip
+*.rar
+*.tar.gz
+
+# Ignore build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.refint/
+*.ref/
+*.apphost.exe
+
+# Ignore IDE-specific files
 .vs/
+*.suo
+*.json
