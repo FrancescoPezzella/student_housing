@@ -9,7 +9,7 @@ namespace HouseChoresManagement
         private void Rules_Click(object sender, EventArgs e)
         {
             //this.Hide();
-            Rules rulesPage = new Rules();
+            RulesPage rulesPage = new RulesPage();
             rulesPage.ShowDialog();
         }
         private void aboutUs_Click(object sender, EventArgs e)

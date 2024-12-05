@@ -13,10 +13,10 @@
     <Compile Update="DashBoard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Rules.cs">
+    <Compile Update="RulesPage.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="RulesModify.cs">
+    <Compile Update="RulesModifyPage.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>
