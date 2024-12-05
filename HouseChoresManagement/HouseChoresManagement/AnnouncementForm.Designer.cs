@@ -1,6 +1,6 @@
 ﻿namespace HouseChoresManagement
 {
-    partial class Appointments
+    partial class AnnouncementForm
     {
         /// <summary>
         /// Required designer variable.
@@ -30,14 +30,14 @@
         {
             SuspendLayout();
             // 
-            // Appointments
+            // AnnouncementForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Name = "Appointments";
-            Text = "Appointments";
-            Load += Appointments_Load;
+            ClientSize = new Size(582, 353);
+            Name = "AnnouncementForm";
+            Text = "Announcement Form";
+            Load += AnnouncementForm_Load;
             ResumeLayout(false);
         }
 

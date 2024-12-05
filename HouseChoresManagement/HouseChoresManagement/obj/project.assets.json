@@ -41,24 +41,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\MSI Prestige\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\danie\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
+      "projectUniqueName": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
       "projectName": "HouseChoresManagement",
-      "projectPath": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
-      "packagesPath": "C:\\Users\\MSI Prestige\\.nuget\\packages\\",
-      "outputPath": "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\obj\\",
+      "projectPath": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\HouseChoresManagement.csproj",
+      "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\danie\\OneDrive\\Desktop\\Student_housing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\MSI Prestige\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [

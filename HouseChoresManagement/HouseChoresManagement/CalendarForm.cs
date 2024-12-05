@@ -16,7 +16,7 @@
             InitializeComponent();
             this.Width = 775;
             this.BackColor = Color.FromArgb(46, 51, 73);
-            //appointments = new Dictionary<DateTime, List<string>>();
+            appointments = new Dictionary<DateTime, List<string>>();
             current_year = DateTime.Now.Year;
             current_month = DateTime.Now.Month;
             InitializeUI();
@@ -48,7 +48,7 @@
                 Location = new Point(700, 10)
             };
             rightArrowButton.Click += NavigateNext;
-           
+
 
             headerLabel = new Label
             {
@@ -71,7 +71,7 @@
                 CellBorderStyle = TableLayoutPanelCellBorderStyle.Outset,
                 BackColor = Color.FromArgb(37, 42, 64),
                 Location = new Point(0, 50),
-                Height = 350,
+                Height = this.ClientSize.Height,
                 Width = this.ClientSize.Width
             };
             this.Controls.Add(calendar);
@@ -88,7 +88,7 @@
             {
                 current_month--;
             }
-            
+
             PopulateCalendar(current_year, current_month);
         }
         private void NavigateNext(object sender, EventArgs e)
@@ -102,12 +102,13 @@
             {
                 current_month++;
             }
-            
+
             PopulateCalendar(current_year, current_month);
         }
         private void PopulateCalendar(int year, int month)
         {
             calendar.SuspendLayout();
+            calendar.Hide();
 
             headerLabel.Text = $"{new DateTime(year, month, 1):MMMM yyyy}";
             calendar.Controls.Clear();
@@ -150,24 +151,46 @@
             }
             for (int day_index = 1; day_index <= daysInMonth; day_index++)
             {
-                Label dayLabel = new Label
+                Button dayButton = new Button
                 {
                     Text = day_index.ToString(),
                     Font = new Font("Arial", 10, FontStyle.Regular),
                     TextAlign = ContentAlignment.MiddleCenter,
-                    BorderStyle = BorderStyle.FixedSingle,
+                    FlatStyle = FlatStyle.Flat,
                     ForeColor = Color.White,
                     Width = 100,
-                    Height = 50
+                    Height = 50,
+                    Tag = new DateTime(year, month, day_index)
                 };
                 if (year == DateTime.Now.Year && month == DateTime.Now.Month && day_index == DateTime.Now.Day)
                 {
-                    dayLabel.BackColor = Color.Green;
+                    dayButton.BackColor = Color.Green;
                 }
-                calendar.Controls.Add(dayLabel);
+                dayButton.Click += DayButton_Click;
+                calendar.Controls.Add(dayButton);
             }
             calendar.ResumeLayout();
+            calendar.Show();
         }
+        private void DayButton_Click(object sender, EventArgs e)
+        {
+            Button clickedButton = sender as Button;
+            DialogResult result = MessageBox.Show(
+               $"Do you want to make an announcement for this day?",
+               "Make announcement",
+               MessageBoxButtons.YesNo,
+               MessageBoxIcon.Question
+               );
+            if (result == DialogResult.Yes)
+            {
+                if (clickedButton.Tag is DateTime selectedDate)
+                {
+                    AnnouncementForm announcementForm = new AnnouncementForm(selectedDate);
+                    announcementForm.ShowDialog();
+                }
+            }
+        }
+
         private void CalendarForm_Load(object sender, EventArgs e)
         {
 
