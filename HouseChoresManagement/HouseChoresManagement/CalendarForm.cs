@@ -9,6 +9,7 @@
         private Label headerLabel;
         int current_year;
         int current_month;
+        int current_day;
         private Dictionary<DateTime, List<string>> appointments;
 
         public CalendarForm()
@@ -19,6 +20,8 @@
             appointments = new Dictionary<DateTime, List<string>>();
             current_year = DateTime.Now.Year;
             current_month = DateTime.Now.Month;
+            current_day = DateTime.Now.Day;
+            this.FormClosing += CalendarForm_FormClosing;
             InitializeUI();
             PopulateCalendar(current_year, current_month);
         }
@@ -27,8 +30,8 @@
             header = new GroupBox()
             {
                 Dock = DockStyle.Top,
-                Height = 49,
-                BackColor = Color.LightGray
+                Height = 50,
+                BackColor = Color.FromArgb(160, 160, 160)
             };
             this.Controls.Add(header);
             leftArrowButton = new Button
@@ -52,12 +55,13 @@
 
             headerLabel = new Label
             {
-                Font = new Font("Times New Roman", 16, FontStyle.Bold),
+                Font = new Font("Times New Roman", 15, FontStyle.Bold),
                 TextAlign = ContentAlignment.MiddleCenter,
                 AutoSize = true,
                 Location = new Point(260, 10),
-                ForeColor = Color.Black
+                ForeColor = Color.FromArgb(0, 0, 0)
             };
+
 
             header.Controls.Add(leftArrowButton);
             header.Controls.Add(rightArrowButton);
@@ -88,7 +92,6 @@
             {
                 current_month--;
             }
-
             PopulateCalendar(current_year, current_month);
         }
         private void NavigateNext(object sender, EventArgs e)
@@ -104,6 +107,14 @@
             }
 
             PopulateCalendar(current_year, current_month);
+        }
+        private void CalendarForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            this.Hide();
+            this.ShowInTaskbar = false;
+            e.Cancel = true;
+            Dashboard dashboard = new Dashboard();
+            dashboard.ShowDialog();
         }
         private void PopulateCalendar(int year, int month)
         {
@@ -134,11 +145,10 @@
                     BorderStyle = BorderStyle.FixedSingle,
                     Width = 100,
                     Height = 30,
-                    ForeColor = Color.White
+                    ForeColor = Color.FromArgb(255, 255, 255)
                 };
                 calendar.Controls.Add(weekDayLabel);
             }
-
             for (int i = 0; i < startDayOfWeek - 1; i++)
             {
                 Label emptyLabel = new Label
@@ -157,14 +167,14 @@
                     Font = new Font("Arial", 10, FontStyle.Regular),
                     TextAlign = ContentAlignment.MiddleCenter,
                     FlatStyle = FlatStyle.Flat,
-                    ForeColor = Color.White,
+                    ForeColor = Color.FromArgb(255, 255, 255),
                     Width = 100,
                     Height = 50,
                     Tag = new DateTime(year, month, day_index)
                 };
                 if (year == DateTime.Now.Year && month == DateTime.Now.Month && day_index == DateTime.Now.Day)
                 {
-                    dayButton.BackColor = Color.Green;
+                    dayButton.BackColor = Color.FromArgb(0, 153, 0);
                 }
                 dayButton.Click += DayButton_Click;
                 calendar.Controls.Add(dayButton);
@@ -175,18 +185,33 @@
         private void DayButton_Click(object sender, EventArgs e)
         {
             Button clickedButton = sender as Button;
-            DialogResult result = MessageBox.Show(
-               $"Do you want to make an announcement for this day?",
-               "Make announcement",
-               MessageBoxButtons.YesNo,
-               MessageBoxIcon.Question
-               );
-            if (result == DialogResult.Yes)
+            if (clickedButton.Tag is DateTime selectedDate)
             {
-                if (clickedButton.Tag is DateTime selectedDate)
+                if (selectedDate.Date >= DateTime.Now.Date)
                 {
-                    AnnouncementForm announcementForm = new AnnouncementForm(selectedDate);
-                    announcementForm.ShowDialog();
+                    DialogResult result = MessageBox.Show(
+                        $"Do you want to make an announcement for this day? Click 'No' to view announcements for this day.",
+                        "Make announcement",
+                        MessageBoxButtons.YesNoCancel,
+                        MessageBoxIcon.Question
+                    );
+                    if (result == DialogResult.Yes)
+                    {
+                        AnnouncementForm announcementForm = new AnnouncementForm(selectedDate);
+                        this.Hide();
+                        announcementForm.ShowDialog();
+                    }
+                    else if (result == DialogResult.No)
+                    {
+                        CurrentAnnouncements announcementForm = new CurrentAnnouncements(selectedDate);
+                        this.Hide();
+                        announcementForm.ShowDialog();
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("You cannot create an announcement for a past date.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
                 }
             }
         }
