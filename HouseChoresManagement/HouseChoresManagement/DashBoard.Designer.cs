@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             navbar = new Panel();
+            lblCurrentlyLoggedUser = new Label();
             pnlButtons = new Panel();
             aboutUs = new Button();
             panel1 = new Panel();
@@ -60,6 +61,7 @@
             // navbar
             // 
             navbar.BackColor = Color.FromArgb(24, 30, 54);
+            navbar.Controls.Add(lblCurrentlyLoggedUser);
             navbar.Controls.Add(pnlButtons);
             navbar.Controls.Add(aboutUs);
             navbar.Controls.Add(panel1);
@@ -71,6 +73,17 @@
             navbar.Name = "navbar";
             navbar.Size = new Size(186, 577);
             navbar.TabIndex = 0;
+            // 
+            // lblCurrentlyLoggedUser
+            // 
+            lblCurrentlyLoggedUser.AutoSize = true;
+            lblCurrentlyLoggedUser.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCurrentlyLoggedUser.ForeColor = SystemColors.Window;
+            lblCurrentlyLoggedUser.Location = new Point(47, 168);
+            lblCurrentlyLoggedUser.Name = "lblCurrentlyLoggedUser";
+            lblCurrentlyLoggedUser.Size = new Size(59, 23);
+            lblCurrentlyLoggedUser.TabIndex = 7;
+            lblCurrentlyLoggedUser.Text = "label1";
             // 
             // pnlButtons
             // 
@@ -274,6 +287,7 @@
             Text = "Dashboard";
             Load += Dashboard_Load;
             navbar.ResumeLayout(false);
+            navbar.PerformLayout();
             panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)logo).EndInit();
             pnlPeoplesChores.ResumeLayout(false);
@@ -309,5 +323,6 @@
         private Label lblPeoplesChores;
         private Label lblPersonalChores;
         private Label lblAnnouncements;
+        private Label lblCurrentlyLoggedUser;
     }
 }

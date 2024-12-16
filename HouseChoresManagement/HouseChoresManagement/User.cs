@@ -6,23 +6,26 @@ using System.Threading.Tasks;
 
 namespace HouseChoresManagement
 {
+    [Serializable]
     public class User
     {
-        string firstName;
-        string lastName;
-        string username;
-        string email;
-        string password;
-        string dateOfBirth;
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public string Username { get; set; }
+        public string Email { get; set; }
+        public string Password { get; set; }
+        public DateTime DateOfBirth { get; set; }
 
-        public User(string firstName, string lastName, string username, string email, string password, string dateOfBirth)
+        public User(string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
         {
-            this.firstName = firstName;
-            this.lastName = lastName;
-            this.username = username;
-            this.email = email;
-            this.password = password;
-            this.dateOfBirth = dateOfBirth;
+            this.FirstName = firstName;
+            this.LastName = lastName;
+            this.Username = username;
+            this.Email = email;
+            this.Password = password;
+            this.DateOfBirth = dateOfBirth;
         }
+
+        public User() { }
     }
 }

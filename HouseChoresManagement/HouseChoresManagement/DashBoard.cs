@@ -5,6 +5,7 @@ namespace HouseChoresManagement
         public Dashboard()
         {
             InitializeComponent();
+            lblCurrentlyLoggedUser.Text = GlobalUser.CurrentUser.Username;
         }
         private void Rules_Click(object sender, EventArgs e)
         {

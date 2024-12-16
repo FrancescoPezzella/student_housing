@@ -16,5 +16,29 @@ namespace HouseChoresManagement
         {
             InitializeComponent();
         }
+
+        private void btnGoToRegister_Click(object sender, EventArgs e)
+        {
+            RegisterForm registerForm = new RegisterForm();
+            registerForm.ShowDialog();
+            this.Close();
+        }
+
+        private void btnLogIn_Click(object sender, EventArgs e)
+        {
+            (GlobalUser.CurrentUser, string message) = DBContext.UserLogIn(tbUsernameLogIn.Text, tbPasswordLogIn.Text);
+            
+            if (message == "")
+            {
+                MessageBox.Show($"Welcome {GlobalUser.CurrentUser.Username}");
+                Dashboard dashboard = new Dashboard();
+                dashboard.ShowDialog();
+                this.Close();
+            }
+            else
+            {
+                MessageBox.Show(message);
+            }
+        }
     }
 }

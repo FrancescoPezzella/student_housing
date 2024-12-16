@@ -110,3 +110,6 @@ D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChores
 D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\ref\HouseChoresManagement.dll
 C:\Users\danie\OneDrive\Desktop\Student_housing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.AnnouncementForm.resources
 D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.AnnouncementForm.resources
+D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.LogInForm.resources
+D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\obj\Debug\net8.0-windows\HouseChoresManagement.RegisterForm.resources
+D:\Fontys work\Group project S\housemanagement\studenthousingproject\HouseChoresManagement\HouseChoresManagement\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll

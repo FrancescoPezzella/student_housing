@@ -34,8 +34,8 @@
             tbUsernameLogIn = new TextBox();
             tbPasswordLogIn = new TextBox();
             gbLogIn = new GroupBox();
-            btnLogIn = new Button();
             btnGoToRegister = new Button();
+            btnLogIn = new Button();
             gbLogIn.SuspendLayout();
             SuspendLayout();
             // 
@@ -44,7 +44,7 @@
             lblLogIn.AutoSize = true;
             lblLogIn.Font = new Font("Nirmala UI", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblLogIn.ForeColor = SystemColors.Window;
-            lblLogIn.Location = new Point(343, 0);
+            lblLogIn.Location = new Point(351, 0);
             lblLogIn.Name = "lblLogIn";
             lblLogIn.Size = new Size(212, 81);
             lblLogIn.TabIndex = 0;
@@ -55,38 +55,38 @@
             lblUsernameLogIn.AutoSize = true;
             lblUsernameLogIn.Font = new Font("Nirmala UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblUsernameLogIn.ForeColor = SystemColors.Window;
-            lblUsernameLogIn.Location = new Point(135, 67);
+            lblUsernameLogIn.Location = new Point(210, 23);
             lblUsernameLogIn.Name = "lblUsernameLogIn";
-            lblUsernameLogIn.Size = new Size(156, 38);
+            lblUsernameLogIn.Size = new Size(232, 38);
             lblUsernameLogIn.TabIndex = 1;
-            lblUsernameLogIn.Text = "Username:";
+            lblUsernameLogIn.Text = "Username/Email";
             // 
             // lblPasswordLogIn
             // 
             lblPasswordLogIn.AutoSize = true;
             lblPasswordLogIn.Font = new Font("Nirmala UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPasswordLogIn.ForeColor = SystemColors.Window;
-            lblPasswordLogIn.Location = new Point(135, 168);
+            lblPasswordLogIn.Location = new Point(258, 141);
             lblPasswordLogIn.Name = "lblPasswordLogIn";
-            lblPasswordLogIn.Size = new Size(147, 38);
+            lblPasswordLogIn.Size = new Size(139, 38);
             lblPasswordLogIn.TabIndex = 2;
-            lblPasswordLogIn.Text = "Password:";
+            lblPasswordLogIn.Text = "Password";
             // 
             // tbUsernameLogIn
             // 
-            tbUsernameLogIn.Location = new Point(293, 71);
-            tbUsernameLogIn.Multiline = true;
+            tbUsernameLogIn.Location = new Point(222, 87);
             tbUsernameLogIn.Name = "tbUsernameLogIn";
-            tbUsernameLogIn.Size = new Size(220, 34);
+            tbUsernameLogIn.Size = new Size(220, 27);
             tbUsernameLogIn.TabIndex = 3;
             // 
             // tbPasswordLogIn
             // 
-            tbPasswordLogIn.Location = new Point(293, 172);
-            tbPasswordLogIn.Multiline = true;
+            tbPasswordLogIn.Location = new Point(222, 208);
             tbPasswordLogIn.Name = "tbPasswordLogIn";
-            tbPasswordLogIn.Size = new Size(220, 34);
+            tbPasswordLogIn.PasswordChar = '*';
+            tbPasswordLogIn.Size = new Size(220, 27);
             tbPasswordLogIn.TabIndex = 4;
+            tbPasswordLogIn.UseSystemPasswordChar = true;
             // 
             // gbLogIn
             // 
@@ -102,18 +102,6 @@
             gbLogIn.TabIndex = 5;
             gbLogIn.TabStop = false;
             // 
-            // btnLogIn
-            // 
-            btnLogIn.BackColor = Color.FromArgb(0, 126, 249);
-            btnLogIn.Font = new Font("Nirmala UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLogIn.ForeColor = SystemColors.Window;
-            btnLogIn.Location = new Point(168, 278);
-            btnLogIn.Name = "btnLogIn";
-            btnLogIn.Size = new Size(331, 77);
-            btnLogIn.TabIndex = 5;
-            btnLogIn.Text = "Log In";
-            btnLogIn.UseVisualStyleBackColor = false;
-            // 
             // btnGoToRegister
             // 
             btnGoToRegister.BackColor = Color.FromArgb(46, 51, 73);
@@ -125,6 +113,20 @@
             btnGoToRegister.TabIndex = 6;
             btnGoToRegister.Text = "Don't have an account?";
             btnGoToRegister.UseVisualStyleBackColor = false;
+            btnGoToRegister.Click += btnGoToRegister_Click;
+            // 
+            // btnLogIn
+            // 
+            btnLogIn.BackColor = Color.FromArgb(0, 126, 249);
+            btnLogIn.Font = new Font("Nirmala UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLogIn.ForeColor = SystemColors.Window;
+            btnLogIn.Location = new Point(168, 278);
+            btnLogIn.Name = "btnLogIn";
+            btnLogIn.Size = new Size(331, 77);
+            btnLogIn.TabIndex = 5;
+            btnLogIn.Text = "Log In";
+            btnLogIn.UseVisualStyleBackColor = false;
+            btnLogIn.Click += btnLogIn_Click;
             // 
             // LogInForm
             // 
