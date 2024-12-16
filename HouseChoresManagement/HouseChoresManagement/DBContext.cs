@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Text.Json;
@@ -12,7 +13,7 @@ namespace HouseChoresManagement
     {
         public static List<User> users = new();
         public static FileStream fileStream = null;
-        public static string fileName = "D:\\Fontys work\\Group project S\\housemanagement\\studenthousingproject\\users.txt";
+        public static string fileName = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "users.txt");
 
 
         public static string SaveUser(User user)
