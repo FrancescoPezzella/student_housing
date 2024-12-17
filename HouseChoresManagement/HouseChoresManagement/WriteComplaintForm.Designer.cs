@@ -70,6 +70,7 @@
             // 
             // txbComplainerName
             // 
+            txbComplainerName.BackColor = SystemColors.GradientActiveCaption;
             txbComplainerName.Location = new Point(230, 46);
             txbComplainerName.Name = "txbComplainerName";
             txbComplainerName.Size = new Size(234, 27);
@@ -77,6 +78,7 @@
             // 
             // txbAccusedName
             // 
+            txbAccusedName.BackColor = SystemColors.GradientActiveCaption;
             txbAccusedName.Location = new Point(230, 101);
             txbAccusedName.Name = "txbAccusedName";
             txbAccusedName.Size = new Size(234, 27);
@@ -84,7 +86,8 @@
             // 
             // rtxbDescription
             // 
-            rtxbDescription.Location = new Point(30, 217);
+            rtxbDescription.BackColor = SystemColors.GradientActiveCaption;
+            rtxbDescription.Location = new Point(49, 217);
             rtxbDescription.Name = "rtxbDescription";
             rtxbDescription.Size = new Size(434, 169);
             rtxbDescription.TabIndex = 8;
@@ -93,7 +96,7 @@
             // label3
             // 
             label3.ForeColor = SystemColors.ButtonFace;
-            label3.Location = new Point(30, 181);
+            label3.Location = new Point(49, 181);
             label3.Name = "label3";
             label3.Size = new Size(434, 33);
             label3.TabIndex = 9;

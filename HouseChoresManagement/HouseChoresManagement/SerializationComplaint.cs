@@ -28,11 +28,11 @@ namespace HouseChoresManagement
         }
 
         public void SaveData()
-        {   
-            //If you wish to use a different file for complaints, then you must change the filepath
-            //Make sure it is IN the folder and not just on your local PC
-            string filePath = @"C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\SavedComplaints(test2).bak";
-            
+        {
+            //If you wish to use a different file for complaints, then you must update the filepath
+            string projectDirectory = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\.."));
+            string filePath = Path.Combine(projectDirectory, "SavedComplaints(test2).bak"); 
+
             FileStream fs = null;
 
             try
@@ -54,9 +54,10 @@ namespace HouseChoresManagement
         }
 
         public void LoadData()
-        {       
-            string filePath = @"C:\Users\franc\Desktop\studenthousing\studenthousingproject\HouseChoresManagement\HouseChoresManagement\SavedComplaints(test2).bak";
-            
+        {
+            string projectDirectory = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\.."));
+            string filePath = Path.Combine(projectDirectory, "SavedComplaints(test2).bak"); 
+
             FileStream fs = null;
 
             try
