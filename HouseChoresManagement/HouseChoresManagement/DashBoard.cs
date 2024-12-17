@@ -30,15 +30,6 @@ namespace HouseChoresManagement
             ComplaintForm complaintForm = new ComplaintForm();
             complaintForm.ShowDialog();
         }
-        private void dashboardButton_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Dashboard_Load(object sender, EventArgs e)
-        {
-
-        }
     }
 }
 

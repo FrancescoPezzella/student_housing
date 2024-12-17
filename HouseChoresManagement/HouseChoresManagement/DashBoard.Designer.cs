@@ -170,7 +170,6 @@
             dashboardButton.TabIndex = 1;
             dashboardButton.Text = "Dashboard";
             dashboardButton.UseVisualStyleBackColor = true;
-            dashboardButton.Click += dashboardButton_Click;
             // 
             // pnlPeoplesChores
             // 
@@ -288,7 +287,6 @@
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Dashboard";
-            Load += Dashboard_Load;
             navbar.ResumeLayout(false);
             panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)logo).EndInit();
