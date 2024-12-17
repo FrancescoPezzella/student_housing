@@ -6,6 +6,12 @@ namespace HouseChoresManagement
         {
             InitializeComponent();
         }
+        private void Calendar_Click(object sender, EventArgs e)
+        {
+            //this.Hide();
+            CalendarForm calendarPage = new CalendarForm();
+            calendarPage.ShowDialog();
+        }
         private void Rules_Click(object sender, EventArgs e)
         {
             RulesPage rulesPage = new RulesPage();
@@ -18,8 +24,9 @@ namespace HouseChoresManagement
             this.Hide();
             aboutUsPage.ShowDialog();
         }
-        private void Calendar_Click(object sender, EventArgs e)
+        private void btnComplaint_Click(object sender, EventArgs e)
         {
+<<<<<<< HEAD
             CalendarForm calendarPage = new CalendarForm();
             this.Hide();
             calendarPage.ShowDialog();
@@ -34,6 +41,11 @@ namespace HouseChoresManagement
         private void Dashboard_Load(object sender, EventArgs e)
         {
 
+=======
+            //this.Hide();
+            ComplaintForm complaintForm = new ComplaintForm();
+            complaintForm.ShowDialog();
+>>>>>>> francesco
         }
     }
 }

@@ -1,0 +1,161 @@
+﻿namespace HouseChoresManagement
+{
+    partial class ComplaintForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            btnNo = new Button();
+            label1 = new Label();
+            btnYes = new Button();
+            tabControl1 = new TabControl();
+            tabPage1 = new TabPage();
+            tabPage2 = new TabPage();
+            allComplaints = new ListBox();
+            btnCheckComplaints = new Button();
+            tabControl1.SuspendLayout();
+            tabPage1.SuspendLayout();
+            tabPage2.SuspendLayout();
+            SuspendLayout();
+            // 
+            // btnNo
+            // 
+            btnNo.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnNo.BackColor = Color.Red;
+            btnNo.Font = new Font("Segoe UI", 20F);
+            btnNo.Location = new Point(283, 302);
+            btnNo.Name = "btnNo";
+            btnNo.Size = new Size(306, 148);
+            btnNo.TabIndex = 0;
+            btnNo.Text = "No, I would rather not (good choice)";
+            btnNo.UseVisualStyleBackColor = false;
+            btnNo.Click += btnNo_Click;
+            // 
+            // label1
+            // 
+            label1.Font = new Font("Segoe UI Semibold", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.ButtonFace;
+            label1.Location = new Point(34, 43);
+            label1.Name = "label1";
+            label1.Size = new Size(795, 86);
+            label1.TabIndex = 1;
+            label1.Text = "Would you like to make an anonymous complaint?";
+            label1.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // btnYes
+            // 
+            btnYes.BackColor = Color.FromArgb(46, 51, 73);
+            btnYes.Font = new Font("Segoe UI", 6F);
+            btnYes.Location = new Point(423, 219);
+            btnYes.Name = "btnYes";
+            btnYes.Size = new Size(38, 24);
+            btnYes.TabIndex = 2;
+            btnYes.Text = "Yes";
+            btnYes.UseVisualStyleBackColor = false;
+            btnYes.Click += btnYes_Click;
+            // 
+            // tabControl1
+            // 
+            tabControl1.Controls.Add(tabPage1);
+            tabControl1.Controls.Add(tabPage2);
+            tabControl1.Location = new Point(2, 3);
+            tabControl1.Name = "tabControl1";
+            tabControl1.SelectedIndex = 0;
+            tabControl1.Size = new Size(857, 510);
+            tabControl1.TabIndex = 4;
+            // 
+            // tabPage1
+            // 
+            tabPage1.BackColor = Color.FromArgb(46, 51, 73);
+            tabPage1.Controls.Add(label1);
+            tabPage1.Controls.Add(btnNo);
+            tabPage1.Controls.Add(btnYes);
+            tabPage1.Location = new Point(4, 29);
+            tabPage1.Name = "tabPage1";
+            tabPage1.Padding = new Padding(3);
+            tabPage1.Size = new Size(849, 477);
+            tabPage1.TabIndex = 0;
+            tabPage1.Text = "Make a Complaint";
+            // 
+            // tabPage2
+            // 
+            tabPage2.BackColor = Color.FromArgb(46, 51, 73);
+            tabPage2.Controls.Add(allComplaints);
+            tabPage2.Controls.Add(btnCheckComplaints);
+            tabPage2.Location = new Point(4, 29);
+            tabPage2.Name = "tabPage2";
+            tabPage2.Padding = new Padding(3);
+            tabPage2.Size = new Size(849, 477);
+            tabPage2.TabIndex = 1;
+            tabPage2.Text = "Check Complaints";
+            // 
+            // allComplaints
+            // 
+            allComplaints.FormattingEnabled = true;
+            allComplaints.HorizontalScrollbar = true;
+            allComplaints.Location = new Point(124, 69);
+            allComplaints.Name = "allComplaints";
+            allComplaints.Size = new Size(614, 304);
+            allComplaints.TabIndex = 5;
+            // 
+            // btnCheckComplaints
+            // 
+            btnCheckComplaints.BackColor = Color.FromArgb(255, 255, 192);
+            btnCheckComplaints.Location = new Point(227, 427);
+            btnCheckComplaints.Name = "btnCheckComplaints";
+            btnCheckComplaints.Size = new Size(406, 43);
+            btnCheckComplaints.TabIndex = 4;
+            btnCheckComplaints.Text = "Check all complaints";
+            btnCheckComplaints.UseVisualStyleBackColor = false;
+            btnCheckComplaints.Click += btnCheckComplaints_Click;
+            // 
+            // ComplaintForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(46, 51, 73);
+            ClientSize = new Size(860, 514);
+            Controls.Add(tabControl1);
+            Name = "ComplaintForm";
+            Text = "ComplaintForm";
+            tabControl1.ResumeLayout(false);
+            tabPage1.ResumeLayout(false);
+            tabPage2.ResumeLayout(false);
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Button btnNo;
+        private Label label1;
+        private Button btnYes;
+        private TabControl tabControl1;
+        private TabPage tabPage1;
+        private TabPage tabPage2;
+        private ListBox allComplaints;
+        private Button btnCheckComplaints;
+    }
+}
