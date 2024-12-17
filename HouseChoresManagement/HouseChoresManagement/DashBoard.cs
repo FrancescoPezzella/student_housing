@@ -26,26 +26,9 @@ namespace HouseChoresManagement
         }
         private void btnComplaint_Click(object sender, EventArgs e)
         {
-<<<<<<< HEAD
-            CalendarForm calendarPage = new CalendarForm();
-            this.Hide();
-            calendarPage.ShowDialog();
-
-        }
-
-        private void dashboardButton_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Dashboard_Load(object sender, EventArgs e)
-        {
-
-=======
             //this.Hide();
             ComplaintForm complaintForm = new ComplaintForm();
             complaintForm.ShowDialog();
->>>>>>> francesco
         }
     }
 }
