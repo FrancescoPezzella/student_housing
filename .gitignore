@@ -21,7 +21,6 @@ obj/
 Thumbs.db
 
 # Ignore backup files
-*.bak
 *.old
 *.orig
 
