@@ -4,6 +4,9 @@
     <Compile Update="AboutUs.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="AnnouncementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Appointments.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -13,13 +16,28 @@
     <Compile Update="ComplaintForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="CurrentAnnouncements.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="DashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LogInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterForm.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Rules.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="RulesModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RulesModifyPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RulesPage.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="WriteComplaintForm.cs">
