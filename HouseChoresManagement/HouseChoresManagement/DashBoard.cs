@@ -8,25 +8,25 @@ namespace HouseChoresManagement
         }
         private void Calendar_Click(object sender, EventArgs e)
         {
-            //this.Hide();
+            this.Hide();
             CalendarForm calendarPage = new CalendarForm();
             calendarPage.ShowDialog();
         }
         private void Rules_Click(object sender, EventArgs e)
         {
-            RulesPage rulesPage = new RulesPage();
             this.Hide();
+            RulesPage rulesPage = new RulesPage();
             rulesPage.ShowDialog();
         }
         private void aboutUs_Click(object sender, EventArgs e)
         {
-            AboutUs aboutUsPage = new AboutUs();
             this.Hide();
+            AboutUs aboutUsPage = new AboutUs();
             aboutUsPage.ShowDialog();
         }
         private void btnComplaint_Click(object sender, EventArgs e)
         {
-            //this.Hide();
+            this.Hide();
             ComplaintForm complaintForm = new ComplaintForm();
             complaintForm.ShowDialog();
         }

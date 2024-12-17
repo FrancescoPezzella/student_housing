@@ -32,19 +32,8 @@ namespace HouseChoresManagement
         private void btnNo_Click(object sender, EventArgs e)
         {
             this.Close();
-
-            //Prevents multiple instances of a Dashboard from being opened
-
-            Dashboard dashBoard = Application.OpenForms.OfType<Dashboard>().FirstOrDefault();
-            if (dashBoard == null)
-            {
-                dashBoard = new Dashboard();
-                dashBoard.Show();
-            }
-            else
-            {
-                dashBoard.BringToFront();
-            }
+            Dashboard dashboardPage = new Dashboard();
+            dashboardPage.Show();
         }
 
         private void btnCheckComplaints_Click(object sender, EventArgs e)

@@ -11,7 +11,6 @@ namespace HouseChoresManagement
         private void btReturnToDashboard_Click(object sender, EventArgs e)
         {
             this.Close();
-
             Dashboard dashBoard = new Dashboard();
             dashBoard.Show();
         }
