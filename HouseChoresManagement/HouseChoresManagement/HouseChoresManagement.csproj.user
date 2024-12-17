@@ -10,6 +10,9 @@
     <Compile Update="CalendarForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="ComplaintForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="DashBoard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -17,6 +20,9 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="RulesModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WriteComplaintForm.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

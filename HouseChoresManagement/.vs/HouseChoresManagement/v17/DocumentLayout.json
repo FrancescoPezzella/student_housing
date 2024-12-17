@@ -3,28 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\savedcomplaints(test2).bak||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\savedcomplaints(test2).bak||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\serializationcomplaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\serializationcomplaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\writecomplaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\writecomplaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\aboutus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\housechoresmanagement\\writecomplaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\writecomplaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\housechoresmanagement\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|c:\\users\\franc\\desktop\\studenthousing\\studenthousingproject\\housechoresmanagement\\housechoresmanagement\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{094176E2-EBED-4AB1-893E-8905A0F630B8}|HouseChoresManagement\\HouseChoresManagement.csproj|solutionrelative:housechoresmanagement\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,88 +50,144 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AboutUs.cs",
-              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs",
-              "RelativeDocumentMoniker": "HouseChoresManagement\\AboutUs.cs",
-              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs",
-              "RelativeToolTip": "HouseChoresManagement\\AboutUs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "ComplaintForm.cs",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\ComplaintForm.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\ComplaintForm.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\ComplaintForm.cs",
+              "RelativeToolTip": "HouseChoresManagement\\ComplaintForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T12:04:15.115Z",
+              "WhenOpened": "2024-12-16T12:34:54.131Z",
               "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AboutUs.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs",
-              "RelativeDocumentMoniker": "HouseChoresManagement\\AboutUs.cs",
-              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs [Design]",
-              "RelativeToolTip": "HouseChoresManagement\\AboutUs.cs [Design]",
+              "DocumentIndex": 8,
+              "Title": "ComplaintForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\ComplaintForm.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\ComplaintForm.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\ComplaintForm.cs [Design]",
+              "RelativeToolTip": "HouseChoresManagement\\ComplaintForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T12:04:11.764Z",
+              "WhenOpened": "2024-12-16T12:29:19.181Z",
               "IsPinned": true,
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Rules.cs",
-              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Rules.cs",
-              "RelativeDocumentMoniker": "HouseChoresManagement\\Rules.cs",
-              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Rules.cs",
-              "RelativeToolTip": "HouseChoresManagement\\Rules.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "WriteComplaintForm.cs",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\WriteComplaintForm.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\WriteComplaintForm.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\WriteComplaintForm.cs",
+              "RelativeToolTip": "HouseChoresManagement\\WriteComplaintForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T12:11:22.404Z",
+              "WhenOpened": "2024-12-16T13:31:18.873Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WriteComplaintForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\WriteComplaintForm.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\WriteComplaintForm.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\WriteComplaintForm.cs [Design]",
+              "RelativeToolTip": "HouseChoresManagement\\WriteComplaintForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T13:28:36.885Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SerializationComplaint.cs",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\SerializationComplaint.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\SerializationComplaint.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\SerializationComplaint.cs",
+              "RelativeToolTip": "HouseChoresManagement\\SerializationComplaint.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDkAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T12:44:30.56Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Complaint.cs",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Complaint.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\Complaint.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Complaint.cs",
+              "RelativeToolTip": "HouseChoresManagement\\Complaint.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAvwBQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T12:36:20.776Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SavedComplaints(test2).bak",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\SavedComplaints(test2).bak",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\SavedComplaints(test2).bak",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\SavedComplaints(test2).bak*",
+              "RelativeToolTip": "HouseChoresManagement\\SavedComplaints(test2).bak*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-12-17T10:30:55.092Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Rules.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Rules.cs",
-              "RelativeDocumentMoniker": "HouseChoresManagement\\Rules.cs",
-              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\Rules.cs [Design]",
-              "RelativeToolTip": "HouseChoresManagement\\Rules.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T12:06:09.964Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "DashBoard.cs",
               "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\DashBoard.cs",
               "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs*",
               "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T12:04:02.369Z",
+              "WhenOpened": "2024-12-17T10:27:55.323Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "DashBoard.cs [Design]",
               "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs",
               "RelativeDocumentMoniker": "HouseChoresManagement\\DashBoard.cs",
               "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\DashBoard.cs [Design]*",
               "RelativeToolTip": "HouseChoresManagement\\DashBoard.cs [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-04T11:48:41.595Z",
+              "WhenOpened": "2024-12-17T10:23:44.115Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AboutUs.cs",
+              "DocumentMoniker": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs",
+              "RelativeDocumentMoniker": "HouseChoresManagement\\AboutUs.cs",
+              "ToolTip": "C:\\Users\\franc\\Desktop\\studenthousing\\studenthousingproject\\HouseChoresManagement\\HouseChoresManagement\\AboutUs.cs",
+              "RelativeToolTip": "HouseChoresManagement\\AboutUs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T10:24:01.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }
