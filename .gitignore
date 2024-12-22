@@ -21,7 +21,6 @@ obj/
 Thumbs.db
 
 # Ignore backup files
-*.bak
 *.old
 *.orig
 
@@ -64,4 +63,22 @@ obj/
 *.json
 *.user
 *.cache
+<<<<<<< HEAD
 *.log
+
+
+# Exclude build artifacts and intermediate files
+bin/
+obj/
+
+# NuGet artifacts
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.cache
+project.assets.json
+
+# EditorConfig files generated during build
+*.GeneratedMSBuildEditorConfig.editorconfig
+=======
+*.log
+>>>>>>> LogIn/Register

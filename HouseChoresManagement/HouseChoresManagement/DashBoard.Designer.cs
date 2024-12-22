@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             navbar = new Panel();
-            lblCurrentlyLoggedUser = new Label();
+            btnComplaint = new Button();
             pnlButtons = new Panel();
             aboutUs = new Button();
             panel1 = new Panel();
@@ -61,7 +61,7 @@
             // navbar
             // 
             navbar.BackColor = Color.FromArgb(24, 30, 54);
-            navbar.Controls.Add(lblCurrentlyLoggedUser);
+            navbar.Controls.Add(btnComplaint);
             navbar.Controls.Add(pnlButtons);
             navbar.Controls.Add(aboutUs);
             navbar.Controls.Add(panel1);
@@ -74,16 +74,19 @@
             navbar.Size = new Size(186, 577);
             navbar.TabIndex = 0;
             // 
-            // lblCurrentlyLoggedUser
+            // btnComplaint
             // 
-            lblCurrentlyLoggedUser.AutoSize = true;
-            lblCurrentlyLoggedUser.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblCurrentlyLoggedUser.ForeColor = SystemColors.Window;
-            lblCurrentlyLoggedUser.Location = new Point(47, 168);
-            lblCurrentlyLoggedUser.Name = "lblCurrentlyLoggedUser";
-            lblCurrentlyLoggedUser.Size = new Size(59, 23);
-            lblCurrentlyLoggedUser.TabIndex = 7;
-            lblCurrentlyLoggedUser.Text = "label1";
+            btnComplaint.FlatAppearance.BorderSize = 0;
+            btnComplaint.FlatStyle = FlatStyle.Flat;
+            btnComplaint.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnComplaint.ForeColor = Color.FromArgb(0, 126, 249);
+            btnComplaint.Location = new Point(3, 391);
+            btnComplaint.Name = "btnComplaint";
+            btnComplaint.Size = new Size(180, 29);
+            btnComplaint.TabIndex = 7;
+            btnComplaint.Text = "Make a Complaint";
+            btnComplaint.UseVisualStyleBackColor = true;
+            btnComplaint.Click += btnComplaint_Click;
             // 
             // pnlButtons
             // 
@@ -99,9 +102,9 @@
             aboutUs.FlatStyle = FlatStyle.Flat;
             aboutUs.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             aboutUs.ForeColor = Color.FromArgb(0, 126, 249);
-            aboutUs.Location = new Point(-3, 356);
+            aboutUs.Location = new Point(0, 356);
             aboutUs.Name = "aboutUs";
-            aboutUs.Size = new Size(186, 29);
+            aboutUs.Size = new Size(183, 29);
             aboutUs.TabIndex = 5;
             aboutUs.Text = "About us";
             aboutUs.UseVisualStyleBackColor = true;
@@ -133,9 +136,9 @@
             Calendar.FlatStyle = FlatStyle.Flat;
             Calendar.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Calendar.ForeColor = Color.FromArgb(0, 126, 249);
-            Calendar.Location = new Point(-3, 286);
+            Calendar.Location = new Point(3, 286);
             Calendar.Name = "Calendar";
-            Calendar.Size = new Size(186, 29);
+            Calendar.Size = new Size(180, 29);
             Calendar.TabIndex = 2;
             Calendar.Text = "Calendar";
             Calendar.UseVisualStyleBackColor = true;
@@ -147,9 +150,9 @@
             Rules.FlatStyle = FlatStyle.Flat;
             Rules.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Rules.ForeColor = Color.FromArgb(0, 126, 249);
-            Rules.Location = new Point(-3, 321);
+            Rules.Location = new Point(3, 321);
             Rules.Name = "Rules";
-            Rules.Size = new Size(186, 29);
+            Rules.Size = new Size(180, 29);
             Rules.TabIndex = 4;
             Rules.Text = "Rules";
             Rules.UseVisualStyleBackColor = true;
@@ -161,13 +164,12 @@
             dashboardButton.FlatStyle = FlatStyle.Flat;
             dashboardButton.Font = new Font("Nirmala UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             dashboardButton.ForeColor = Color.FromArgb(0, 126, 249);
-            dashboardButton.Location = new Point(-3, 251);
+            dashboardButton.Location = new Point(3, 251);
             dashboardButton.Name = "dashboardButton";
-            dashboardButton.Size = new Size(186, 29);
+            dashboardButton.Size = new Size(180, 29);
             dashboardButton.TabIndex = 1;
             dashboardButton.Text = "Dashboard";
             dashboardButton.UseVisualStyleBackColor = true;
-            dashboardButton.Click += dashboardButton_Click;
             // 
             // pnlPeoplesChores
             // 
@@ -285,7 +287,6 @@
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Dashboard";
-            Load += Dashboard_Load;
             navbar.ResumeLayout(false);
             navbar.PerformLayout();
             panel1.ResumeLayout(false);
@@ -323,6 +324,6 @@
         private Label lblPeoplesChores;
         private Label lblPersonalChores;
         private Label lblAnnouncements;
-        private Label lblCurrentlyLoggedUser;
+        private Button btnComplaint;
     }
 }
