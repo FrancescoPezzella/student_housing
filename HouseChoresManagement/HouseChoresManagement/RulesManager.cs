@@ -25,7 +25,6 @@
             {
                 rulesCollection[ruleNumber] = newRuleDescriprion;
             }
-            //else?
 
             SaveChangesToStorage();
         }
@@ -38,7 +37,6 @@
                 rulesCollection.Remove(ruleNumber);
                 UpdateIndexes();
             }
-            //else?
 
             SaveChangesToStorage();
         }
@@ -114,13 +112,6 @@
 
             return lastIndex;
         }
-
-        public Dictionary<int, string> GetRules()
-        {
-            return rulesCollection;
-        }
-
-
     }
 }
 

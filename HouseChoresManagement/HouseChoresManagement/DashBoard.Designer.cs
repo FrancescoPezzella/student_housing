@@ -91,9 +91,9 @@
             // pnlButtons
             // 
             pnlButtons.BackColor = Color.FromArgb(0, 126, 249);
-            pnlButtons.Location = new Point(0, 251);
+            pnlButtons.Location = new Point(-7, 251);
             pnlButtons.Name = "pnlButtons";
-            pnlButtons.Size = new Size(3, 140);
+            pnlButtons.Size = new Size(10, 169);
             pnlButtons.TabIndex = 6;
             // 
             // aboutUs
