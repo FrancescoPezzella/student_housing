@@ -47,6 +47,7 @@
             pnlAnnouncements = new Panel();
             pnlAnnouncementsTitle = new Panel();
             lblAnnouncements = new Label();
+            lblCurrentlyLoggedUser = new Label();
             navbar.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)logo).BeginInit();
@@ -61,6 +62,7 @@
             // navbar
             // 
             navbar.BackColor = Color.FromArgb(24, 30, 54);
+            navbar.Controls.Add(lblCurrentlyLoggedUser);
             navbar.Controls.Add(btnComplaint);
             navbar.Controls.Add(pnlButtons);
             navbar.Controls.Add(aboutUs);
@@ -273,6 +275,17 @@
             lblAnnouncements.TabIndex = 0;
             lblAnnouncements.Text = "Announcements";
             // 
+            // lblCurrentlyLoggedUser
+            // 
+            lblCurrentlyLoggedUser.AutoSize = true;
+            lblCurrentlyLoggedUser.Font = new Font("Nirmala UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCurrentlyLoggedUser.ForeColor = SystemColors.Window;
+            lblCurrentlyLoggedUser.Location = new Point(32, 171);
+            lblCurrentlyLoggedUser.Name = "lblCurrentlyLoggedUser";
+            lblCurrentlyLoggedUser.Size = new Size(125, 28);
+            lblCurrentlyLoggedUser.TabIndex = 8;
+            lblCurrentlyLoggedUser.Text = "CurrentUser";
+            // 
             // Dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -325,5 +338,6 @@
         private Label lblPersonalChores;
         private Label lblAnnouncements;
         private Button btnComplaint;
+        private Label lblCurrentlyLoggedUser;
     }
 }
