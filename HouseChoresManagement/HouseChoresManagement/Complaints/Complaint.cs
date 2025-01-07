@@ -1,6 +1,6 @@
 ﻿using System.Runtime.Serialization;
 
-namespace HouseChoresManagement
+namespace HouseChoresManagement.Complaints
 {
     [DataContract]
     public class Complaint
@@ -11,18 +11,18 @@ namespace HouseChoresManagement
         public string AccusedName { get; private set; }
         [DataMember]
         public string Description { get; private set; }
-        
-        public Complaint (string complainerName, string accusedName, string description)
+
+        public Complaint(string complainerName, string accusedName, string description)
         {
-            this.ComplainerName = complainerName;
-            this.AccusedName = accusedName;
-            this.Description = description;
+            ComplainerName = complainerName;
+            AccusedName = accusedName;
+            Description = description;
         }
         public Complaint(string accusedName, string description)
         {
-            this.ComplainerName = "Anonymous";
-            this.AccusedName = accusedName;
-            this.Description = description;
+            ComplainerName = "Anonymous";
+            AccusedName = accusedName;
+            Description = description;
         }
 
         public string GetInfo()

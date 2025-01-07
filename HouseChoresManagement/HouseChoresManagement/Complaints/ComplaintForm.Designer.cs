@@ -34,7 +34,10 @@
             tabControl1 = new TabControl();
             tabPage1 = new TabPage();
             tabPage2 = new TabPage();
-            allComplaints = new ListBox();
+            listComplaints = new ListView();
+            coComplainer = new ColumnHeader();
+            coComplainee = new ColumnHeader();
+            coIssue = new ColumnHeader();
             btnCheckComplaints = new Button();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
@@ -103,7 +106,7 @@
             // tabPage2
             // 
             tabPage2.BackColor = Color.FromArgb(46, 51, 73);
-            tabPage2.Controls.Add(allComplaints);
+            tabPage2.Controls.Add(listComplaints);
             tabPage2.Controls.Add(btnCheckComplaints);
             tabPage2.Location = new Point(4, 29);
             tabPage2.Name = "tabPage2";
@@ -112,14 +115,30 @@
             tabPage2.TabIndex = 1;
             tabPage2.Text = "Check Complaints";
             // 
-            // allComplaints
+            // listComplaints
             // 
-            allComplaints.FormattingEnabled = true;
-            allComplaints.HorizontalScrollbar = true;
-            allComplaints.Location = new Point(124, 69);
-            allComplaints.Name = "allComplaints";
-            allComplaints.Size = new Size(614, 304);
-            allComplaints.TabIndex = 5;
+            listComplaints.Columns.AddRange(new ColumnHeader[] { coComplainer, coComplainee, coIssue });
+            listComplaints.Location = new Point(104, 62);
+            listComplaints.Name = "listComplaints";
+            listComplaints.Size = new Size(665, 321);
+            listComplaints.TabIndex = 6;
+            listComplaints.UseCompatibleStateImageBehavior = false;
+            listComplaints.View = View.Details;
+            // 
+            // coComplainer
+            // 
+            coComplainer.Text = "Complainer";
+            coComplainer.Width = 150;
+            // 
+            // coComplainee
+            // 
+            coComplainee.Text = "Complainee";
+            coComplainee.Width = 150;
+            // 
+            // coIssue
+            // 
+            coIssue.Text = "Issue";
+            coIssue.Width = 360;
             // 
             // btnCheckComplaints
             // 
@@ -155,7 +174,10 @@
         private TabControl tabControl1;
         private TabPage tabPage1;
         private TabPage tabPage2;
-        private ListBox allComplaints;
         private Button btnCheckComplaints;
+        private ListView listComplaints;
+        private ColumnHeader coComplainer;
+        private ColumnHeader coComplainee;
+        private ColumnHeader coIssue;
     }
 }

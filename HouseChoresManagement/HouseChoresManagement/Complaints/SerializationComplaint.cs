@@ -3,7 +3,7 @@ using System.IO;
 using System.Runtime.Serialization;
 using System.Windows.Forms;
 
-namespace HouseChoresManagement
+namespace HouseChoresManagement.Complaints
 {
     [DataContract]
     public class SerializationComplaint
@@ -31,7 +31,7 @@ namespace HouseChoresManagement
         {
             //If you wish to use a different file for complaints, then you must update the filepath
             string projectDirectory = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\.."));
-            string filePath = Path.Combine(projectDirectory, "SavedComplaints(test2).bak"); 
+            string filePath = Path.Combine(projectDirectory, "Complaints/SavedComplaints.bak");
 
             FileStream fs = null;
 
@@ -56,7 +56,7 @@ namespace HouseChoresManagement
         public void LoadData()
         {
             string projectDirectory = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\.."));
-            string filePath = Path.Combine(projectDirectory, "SavedComplaints(test2).bak"); 
+            string filePath = Path.Combine(projectDirectory, "Complaints/SavedComplaints.bak");
 
             FileStream fs = null;
 

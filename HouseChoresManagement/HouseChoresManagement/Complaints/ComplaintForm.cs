@@ -1,4 +1,5 @@
 ﻿using System;
+using HouseChoresManagement.Complaints;
 
 namespace HouseChoresManagement
 {
@@ -40,19 +41,23 @@ namespace HouseChoresManagement
         {
             //This is for displaying all Complaints
 
-            allComplaints.Items.Clear();
-            serializationComplaint.LoadData();
-            Complaint[] complaints = serializationComplaint.GetAvailableComplaints();
-
-            foreach (var complaint in complaints)
+            try
             {
-                allComplaints.Items.Add(complaint.GetInfo());
-            }
+                listComplaints.Items.Clear();
+                serializationComplaint.LoadData();
+                Complaint[] complaints = serializationComplaint.GetAvailableComplaints();
 
-            if (complaints.Length == 0)
-            {
-                allComplaints.Items.Add("No complaints available.");
+                foreach (var complaint in complaints)
+                {
+                    ListViewItem item1 = new ListViewItem(complaint.ComplainerName);
+                    item1.SubItems.Add(complaint.AccusedName);
+                    item1.SubItems.Add(complaint.Description);
+
+                    listComplaints.Items.Add(item1);
+                }
             }
+            catch (Exception ex)
+            { MessageBox.Show("Unsuccessful attempt of adding Complaints to List."); }
         }
     }
 }
