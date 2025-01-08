@@ -17,9 +17,6 @@ namespace HouseChoresManagement
 
         private static SqlConnection conn = new SqlConnection("Server=mssqlstud.fhict.local;Database=dbi549842_housing;User Id=dbi549842_housing;Password=;TrustServerCertificate=True;");
 
-        public static string fileName = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "users.txt");
-
-
         public static string SaveUser(User user)
         {
             GetUsers();
