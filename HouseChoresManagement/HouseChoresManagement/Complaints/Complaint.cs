@@ -24,10 +24,11 @@ namespace HouseChoresManagement.Complaints
             AccusedName = accusedName;
             Description = description;
         }
-
+        /*
         public string GetInfo()
         {
             return $"Complaint by {ComplainerName} against {AccusedName}. The issue: {Description}";
         }
+        */
     }
 }
