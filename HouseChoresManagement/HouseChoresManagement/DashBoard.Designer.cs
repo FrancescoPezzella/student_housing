@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             navbar = new Panel();
+            lblCurrentlyLoggedUser = new Label();
             btnComplaint = new Button();
             pnlButtons = new Panel();
             aboutUs = new Button();
@@ -47,7 +48,6 @@
             pnlAnnouncements = new Panel();
             pnlAnnouncementsTitle = new Panel();
             lblAnnouncements = new Label();
-            lblCurrentlyLoggedUser = new Label();
             navbar.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)logo).BeginInit();
@@ -75,6 +75,17 @@
             navbar.Name = "navbar";
             navbar.Size = new Size(186, 577);
             navbar.TabIndex = 0;
+            // 
+            // lblCurrentlyLoggedUser
+            // 
+            lblCurrentlyLoggedUser.AutoSize = true;
+            lblCurrentlyLoggedUser.Font = new Font("Nirmala UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCurrentlyLoggedUser.ForeColor = SystemColors.Window;
+            lblCurrentlyLoggedUser.Location = new Point(32, 171);
+            lblCurrentlyLoggedUser.Name = "lblCurrentlyLoggedUser";
+            lblCurrentlyLoggedUser.Size = new Size(125, 28);
+            lblCurrentlyLoggedUser.TabIndex = 8;
+            lblCurrentlyLoggedUser.Text = "CurrentUser";
             // 
             // btnComplaint
             // 
@@ -274,17 +285,6 @@
             lblAnnouncements.Size = new Size(189, 31);
             lblAnnouncements.TabIndex = 0;
             lblAnnouncements.Text = "Announcements";
-            // 
-            // lblCurrentlyLoggedUser
-            // 
-            lblCurrentlyLoggedUser.AutoSize = true;
-            lblCurrentlyLoggedUser.Font = new Font("Nirmala UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblCurrentlyLoggedUser.ForeColor = SystemColors.Window;
-            lblCurrentlyLoggedUser.Location = new Point(32, 171);
-            lblCurrentlyLoggedUser.Name = "lblCurrentlyLoggedUser";
-            lblCurrentlyLoggedUser.Size = new Size(125, 28);
-            lblCurrentlyLoggedUser.TabIndex = 8;
-            lblCurrentlyLoggedUser.Text = "CurrentUser";
             // 
             // Dashboard
             // 
