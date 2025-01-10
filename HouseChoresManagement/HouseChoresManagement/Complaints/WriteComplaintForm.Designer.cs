@@ -39,12 +39,12 @@
             // 
             // btnSubmit
             // 
-            btnSubmit.BackColor = Color.FromArgb(46, 51, 73);
-            btnSubmit.Font = new Font("Segoe UI", 6F);
-            btnSubmit.ForeColor = SystemColors.ButtonFace;
-            btnSubmit.Location = new Point(476, 414);
+            btnSubmit.BackColor = Color.FromArgb(192, 255, 192);
+            btnSubmit.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
+            btnSubmit.ForeColor = SystemColors.ControlText;
+            btnSubmit.Location = new Point(367, 411);
             btnSubmit.Name = "btnSubmit";
-            btnSubmit.Size = new Size(53, 24);
+            btnSubmit.Size = new Size(107, 28);
             btnSubmit.TabIndex = 3;
             btnSubmit.Text = "Submit";
             btnSubmit.UseVisualStyleBackColor = false;
@@ -52,62 +52,73 @@
             // 
             // label1
             // 
-            label1.ForeColor = SystemColors.ButtonFace;
-            label1.Location = new Point(30, 35);
+            label1.BackColor = Color.FromArgb(192, 255, 192);
+            label1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.ControlText;
+            label1.Location = new Point(230, 106);
             label1.Name = "label1";
-            label1.Size = new Size(198, 43);
+            label1.Size = new Size(380, 25);
             label1.TabIndex = 4;
-            label1.Text = "Your name (leave this blank to remain anonymous):";
+            label1.Text = "Enter name (leave this blank to remain anonymous)";
+            label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // label2
             // 
-            label2.ForeColor = SystemColors.ButtonFace;
-            label2.Location = new Point(33, 92);
+            label2.BackColor = Color.FromArgb(192, 255, 192);
+            label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
+            label2.ForeColor = SystemColors.ControlText;
+            label2.Location = new Point(252, 164);
             label2.Name = "label2";
-            label2.Size = new Size(195, 45);
+            label2.Size = new Size(337, 25);
             label2.TabIndex = 5;
             label2.Text = "The person/issue you are making a complaint about:";
+            label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // txbComplainerName
             // 
-            txbComplainerName.BackColor = SystemColors.GradientActiveCaption;
-            txbComplainerName.Location = new Point(230, 46);
+            txbComplainerName.BackColor = SystemColors.ButtonFace;
+            txbComplainerName.Location = new Point(276, 134);
             txbComplainerName.Name = "txbComplainerName";
-            txbComplainerName.Size = new Size(234, 27);
+            txbComplainerName.Size = new Size(288, 27);
             txbComplainerName.TabIndex = 6;
             // 
             // txbAccusedName
             // 
-            txbAccusedName.BackColor = SystemColors.GradientActiveCaption;
-            txbAccusedName.Location = new Point(230, 101);
+            txbAccusedName.BackColor = SystemColors.ButtonFace;
+            txbAccusedName.Location = new Point(276, 192);
             txbAccusedName.Name = "txbAccusedName";
-            txbAccusedName.Size = new Size(234, 27);
+            txbAccusedName.Size = new Size(288, 27);
             txbAccusedName.TabIndex = 7;
             // 
             // rtxbDescription
             // 
-            rtxbDescription.BackColor = SystemColors.GradientActiveCaption;
-            rtxbDescription.Location = new Point(49, 217);
+            rtxbDescription.BackColor = SystemColors.ButtonFace;
+            rtxbDescription.Location = new Point(216, 250);
             rtxbDescription.Name = "rtxbDescription";
-            rtxbDescription.Size = new Size(434, 169);
+            rtxbDescription.Size = new Size(409, 155);
             rtxbDescription.TabIndex = 8;
             rtxbDescription.Text = "";
             // 
             // label3
             // 
-            label3.ForeColor = SystemColors.ButtonFace;
-            label3.Location = new Point(49, 181);
+            label3.BackColor = Color.FromArgb(192, 255, 192);
+            label3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
+            label3.ForeColor = SystemColors.ControlText;
+            label3.Location = new Point(274, 222);
             label3.Name = "label3";
-            label3.Size = new Size(434, 33);
+            label3.Size = new Size(293, 25);
             label3.TabIndex = 9;
-            label3.Text = "Please write your issue here and click submit when you are done:";
+            label3.Text = "Please write a description of your issue";
+            label3.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // WriteComplaintForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(46, 51, 73);
-            ClientSize = new Size(541, 450);
+            BackgroundImage = Properties.Resources.green_frame;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(840, 556);
             Controls.Add(label3);
             Controls.Add(rtxbDescription);
             Controls.Add(txbAccusedName);

@@ -29,96 +29,87 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AboutUs));
+            btComplain = new Button();
             lbText = new Label();
             lbTitle = new Label();
             btReturnToDashboard = new Button();
-            btComplain = new Button();
-            groupBox1 = new GroupBox();
-            groupBox1.SuspendLayout();
             SuspendLayout();
+            // 
+            // btComplain
+            // 
+            btComplain.BackColor = Color.FromArgb(192, 255, 192);
+            btComplain.FlatAppearance.BorderSize = 0;
+            btComplain.Font = new Font("Nirmala UI", 7F, FontStyle.Bold);
+            btComplain.ForeColor = SystemColors.ControlText;
+            btComplain.Location = new Point(0, 2);
+            btComplain.Name = "btComplain";
+            btComplain.Size = new Size(131, 39);
+            btComplain.TabIndex = 8;
+            btComplain.Text = "Make a complaint about us :(";
+            btComplain.UseVisualStyleBackColor = false;
+            btComplain.Click += btComplain_Click;
             // 
             // lbText
             // 
-            lbText.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbText.ForeColor = SystemColors.ButtonFace;
-            lbText.Location = new Point(6, 101);
+            lbText.BackColor = Color.FromArgb(192, 255, 192);
+            lbText.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
+            lbText.ForeColor = SystemColors.ControlText;
+            lbText.Location = new Point(95, 148);
             lbText.Name = "lbText";
-            lbText.Size = new Size(801, 347);
+            lbText.Size = new Size(743, 293);
             lbText.TabIndex = 3;
             lbText.Text = resources.GetString("lbText.Text");
-            lbText.TextAlign = ContentAlignment.TopCenter;
+            lbText.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lbTitle
             // 
             lbTitle.AutoSize = true;
-            lbTitle.Font = new Font("Segoe UI Semibold", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbTitle.ForeColor = SystemColors.ButtonFace;
-            lbTitle.Location = new Point(149, 23);
+            lbTitle.BackColor = Color.FromArgb(192, 255, 192);
+            lbTitle.Font = new Font("Segoe UI Semibold", 24F, FontStyle.Bold);
+            lbTitle.ForeColor = SystemColors.ControlText;
+            lbTitle.Location = new Point(302, 84);
             lbTitle.Name = "lbTitle";
-            lbTitle.Size = new Size(528, 62);
+            lbTitle.Size = new Size(329, 54);
             lbTitle.TabIndex = 2;
-            lbTitle.Text = "So a little bit about us...";
+            lbTitle.Text = "A Little About Us";
+            lbTitle.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // btReturnToDashboard
             // 
+            btReturnToDashboard.BackColor = Color.FromArgb(192, 255, 192);
             btReturnToDashboard.FlatAppearance.BorderSize = 0;
-            btReturnToDashboard.FlatStyle = FlatStyle.Flat;
-            btReturnToDashboard.Font = new Font("Nirmala UI", 16F, FontStyle.Bold);
-            btReturnToDashboard.ForeColor = Color.FromArgb(0, 126, 249);
-            btReturnToDashboard.Location = new Point(366, 518);
+            btReturnToDashboard.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold);
+            btReturnToDashboard.ForeColor = SystemColors.ControlText;
+            btReturnToDashboard.Location = new Point(332, 444);
             btReturnToDashboard.Name = "btReturnToDashboard";
-            btReturnToDashboard.Size = new Size(186, 50);
+            btReturnToDashboard.Size = new Size(269, 39);
             btReturnToDashboard.TabIndex = 7;
             btReturnToDashboard.Text = "Return";
-            btReturnToDashboard.UseVisualStyleBackColor = true;
+            btReturnToDashboard.UseVisualStyleBackColor = false;
             btReturnToDashboard.Click += btReturnToDashboard_Click;
-            // 
-            // btComplain
-            // 
-            btComplain.FlatAppearance.BorderSize = 0;
-            btComplain.FlatStyle = FlatStyle.Flat;
-            btComplain.Font = new Font("Nirmala UI", 7F, FontStyle.Bold);
-            btComplain.ForeColor = Color.Red;
-            btComplain.Location = new Point(0, 2);
-            btComplain.Name = "btComplain";
-            btComplain.Size = new Size(131, 50);
-            btComplain.TabIndex = 8;
-            btComplain.Text = "Make a complaint about us :(";
-            btComplain.UseVisualStyleBackColor = true;
-            btComplain.Click += btComplain_Click;
-            // 
-            // groupBox1
-            // 
-            groupBox1.Controls.Add(lbTitle);
-            groupBox1.Controls.Add(lbText);
-            groupBox1.Location = new Point(40, 58);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(813, 454);
-            groupBox1.TabIndex = 9;
-            groupBox1.TabStop = false;
             // 
             // AboutUs
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(44, 26, 46);
-            ClientSize = new Size(905, 571);
-            Controls.Add(groupBox1);
+            BackColor = Color.Red;
+            BackgroundImage = Properties.Resources.green_frame;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(933, 530);
+            Controls.Add(lbText);
+            Controls.Add(lbTitle);
             Controls.Add(btComplain);
             Controls.Add(btReturnToDashboard);
             Name = "AboutUs";
             Text = "AboutUs";
-            groupBox1.ResumeLayout(false);
-            groupBox1.PerformLayout();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
-
+        private Button btComplain;
         private Label lbText;
         private Label lbTitle;
         private Button btReturnToDashboard;
-        private Button btComplain;
-        private GroupBox groupBox1;
     }
 }

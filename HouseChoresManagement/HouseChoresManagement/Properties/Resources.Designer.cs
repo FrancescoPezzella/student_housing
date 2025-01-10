@@ -63,6 +63,16 @@ namespace HouseChoresManagement.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap green_frame {
+            get {
+                object obj = ResourceManager.GetObject("green-frame", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap housemateLogo {
             get {
                 object obj = ResourceManager.GetObject("housemateLogo", resourceCulture);

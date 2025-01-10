@@ -10,7 +10,6 @@
             DisplayRules();
         }
 
-
         private void DisplayRules()
         {
             lbRule1.Text = "";
@@ -20,15 +19,6 @@
             }
         }
 
-
-        private void btReturnToDashboard_Click(object sender, EventArgs e)
-        {
-            this.Close();
-            Dashboard dashBoard = new Dashboard();
-            dashBoard.Show();
-        }
-
-
         private void btAddRules_Click(object sender, EventArgs e)
         {
             RulesModifyPage rulesModifyPage = new RulesModifyPage(rulesManager);
@@ -36,7 +26,11 @@
             {
                 DisplayRules();
             }
+        }
 
+        private void btReturnToDashboard_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

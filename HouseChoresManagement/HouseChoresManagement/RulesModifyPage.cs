@@ -20,15 +20,13 @@ namespace HouseChoresManagement
             InitializeComponent();
 
             this.rulesManager = rulesManager;
-            tbWriteRule.Visible = false;
+            tbRuleThing.Visible = false;
             nudRuleNum.Visible = false;
         }
 
-
-
         private void button1_Click(object sender, EventArgs e)
         {
-            string text = tbWriteRule.Text;
+            string text = tbRuleThing.Text;
             int num = (int)nudRuleNum.Value;
 
             if (rbAdd.Checked)
@@ -52,19 +50,19 @@ namespace HouseChoresManagement
 
         private void rbAdd_CheckedChanged(object sender, EventArgs e)
         {
-            tbWriteRule.Visible = true;
+            tbRuleThing.Visible = true;
             nudRuleNum.Visible = false;
         }
 
         private void rbEdit_CheckedChanged(object sender, EventArgs e)
         {
-            tbWriteRule.Visible = true;
+            tbRuleThing.Visible = true;
             nudRuleNum.Visible = true;
         }
 
         private void rbDelete_CheckedChanged(object sender, EventArgs e)
         {
-            tbWriteRule.Visible = false;
+            tbRuleThing.Visible = false;
             nudRuleNum.Visible = true;
         }
     }

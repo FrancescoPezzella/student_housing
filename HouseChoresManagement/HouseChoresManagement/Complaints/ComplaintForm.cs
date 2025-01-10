@@ -33,8 +33,6 @@ namespace HouseChoresManagement
         private void btnNo_Click(object sender, EventArgs e)
         {
             this.Close();
-            Dashboard dashboardPage = new Dashboard();
-            dashboardPage.Show();
         }
 
         private void btnCheckComplaints_Click(object sender, EventArgs e)
