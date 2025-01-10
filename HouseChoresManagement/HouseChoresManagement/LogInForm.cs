@@ -33,9 +33,9 @@ namespace HouseChoresManagement
                 MessageBox.Show(message);
             }
             MessageBox.Show($"Welcome {GlobalUser.CurrentUser.Username}");
-            this.Hide();
             Dashboard dashboard = new Dashboard();
-            dashboard.ShowDialog();
+            dashboard.Show();
+            this.Hide();
         }
     }
 }

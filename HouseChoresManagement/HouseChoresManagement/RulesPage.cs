@@ -3,11 +3,13 @@
     public partial class RulesPage : Form
     {
         private RulesManager rulesManager = new RulesManager();
+        private Dashboard dashboardMagic;
 
-        public RulesPage()
+        public RulesPage(Dashboard dashboard)
         {
             InitializeComponent();
             DisplayRules();
+            dashboardMagic = dashboard;
         }
 
         private void DisplayRules()
@@ -31,6 +33,7 @@
         private void btReturnToDashboard_Click(object sender, EventArgs e)
         {
             this.Close();
+            dashboardMagic.Show();
         }
     }
 }
