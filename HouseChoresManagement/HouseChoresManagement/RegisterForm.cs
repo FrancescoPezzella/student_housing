@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using BCrypt.Net;
+using HouseChoresManagement.DBContext;
 
 namespace HouseChoresManagement
 {
@@ -30,7 +31,7 @@ namespace HouseChoresManagement
 
                 User user = new User(tbFirstNameRegister.Text, tbLastNameResigter.Text, tbUsernameRegister.Text, tbEmailRegister.Text, BCrypt.Net.BCrypt.HashPassword(tbPasswordRegister.Text), (DateTime)pickDateOfBirthRegister.Value);
 
-                string messageToDisplay = DBContext.SaveUser(user);
+                string messageToDisplay = UserService.SaveUser(user);
 
                 MessageBox.Show(messageToDisplay);
 

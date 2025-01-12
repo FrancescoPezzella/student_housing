@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using HouseChoresManagement.DBContext;
 
 namespace HouseChoresManagement
 {
@@ -26,7 +27,7 @@ namespace HouseChoresManagement
 
         private void btnLogIn_Click(object sender, EventArgs e)
         {
-            (GlobalUser.CurrentUser, string message) = DBContext.UserLogIn(tbUsernameLogIn.Text, tbPasswordLogIn.Text);
+            (GlobalUser.CurrentUser, string message) = UserService.UserLogIn(tbUsernameLogIn.Text, tbPasswordLogIn.Text);
             
             if (message == "")
             {

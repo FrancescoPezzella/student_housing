@@ -9,9 +9,9 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 
-namespace HouseChoresManagement
+namespace HouseChoresManagement.DBContext
 {
-    public static class DBContext
+    public static class UserService
     {
         public static List<User> users { get; set; } = new();
 
@@ -21,8 +21,8 @@ namespace HouseChoresManagement
         {
             GetUsers();
 
-            if (users.Contains(user)) 
-            { 
+            if (users.Contains(user))
+            {
                 return "User with this username and/or email already exists";
             }
 
@@ -48,8 +48,8 @@ namespace HouseChoresManagement
             return "Account created successfully";
         }
 
-                
-        
+
+
 
         public static void GetUsers()
         {
