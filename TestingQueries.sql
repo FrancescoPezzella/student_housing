@@ -21,7 +21,7 @@ CREATE TABLE Announcement(
 AnnouncementId INT PRIMARY KEY IDENTITY(1,1),
 [Type] INT NOT NULL,
 [Description] VARCHAR(MAX) NOT NULL,
-[Date] DATETIME NOT NULL,
+[Date] VARCHAR(50) NOT NULL,
 UserId INT FOREIGN KEY REFERENCES [User](UserId)
 )
 
@@ -33,6 +33,8 @@ Complaint VARCHAR(MAX) NOT NULL,
 AccusedName VARCHAR(50) NOT NULL,
 UserId INT FOREIGN KEY REFERENCES [User](UserId)
 )
+
+TRUNCATE TABLE Announcement
 
 SELECT * FROM Complaint
 

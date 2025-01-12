@@ -1,4 +1,6 @@
-﻿namespace HouseChoresManagement
+﻿using HouseChoresManagement.DBContext;
+
+namespace HouseChoresManagement
 {
     public partial class CurrentAnnouncements : Form
     {
@@ -82,7 +84,22 @@
         }
         private void CurrentAnnouncements_Load(object sender, EventArgs e)
         {
+            AnnouncementService.GetAnnouncements();
 
+
+            if (AnnouncementService.announcements.Count != 0)
+            {
+                announcementBox.Text = "Announcements for this day";
+
+                foreach (Announcement announcement in AnnouncementService.announcements)
+                {
+                    if (announcement.Date == formattedDate)
+                    {
+                        //Add a list box or something else and populate it with the annoucements
+                       /*just change the announcementBox to the new listBox -> announcementBox.Text += $"{(AnnouncementTypes)announcement.Type}: {announcement.Description} {announcement.Date}\n\n";*/
+                    }
+                }
+            }
         }
     }
 }

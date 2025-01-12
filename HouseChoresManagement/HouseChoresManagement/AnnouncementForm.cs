@@ -1,4 +1,6 @@
-﻿namespace HouseChoresManagement
+﻿using HouseChoresManagement.DBContext;
+
+namespace HouseChoresManagement
 {
     public partial class AnnouncementForm : Form
     {
@@ -109,6 +111,11 @@
             else
             {
                 MessageBox.Show($"Announcement created successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                Announcement annnouncement = new Announcement(cbbAnnouncements.SelectedIndex - 1, textBox.Text, formattedDate, GlobalUser.CurrentUser.UserId);
+
+                AnnouncementService.SaveAnnouncement(annnouncement);
+
                 Dashboard dashboard = new Dashboard();
                 this.Hide();
                 this.ShowInTaskbar = false;

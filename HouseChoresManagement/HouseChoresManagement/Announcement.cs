@@ -11,12 +11,12 @@ namespace HouseChoresManagement
         public int AnnouncementId { get; set; }
         public int Type {  get; set; }
         public string Description { get; set; }
-        public DateTime Date { get; set; }
+        public string Date { get; set; }
         public int UserId { get; set; }
 
         public Announcement() { }
 
-        public Announcement(int type, string description, DateTime date, int userId)
+        public Announcement(int type, string description, string date, int userId)
         {
             this.AnnouncementId = 0;
             this.Type = type;
@@ -25,7 +25,7 @@ namespace HouseChoresManagement
             this.UserId = userId;
         }
 
-        public Announcement(int announcementId, int type, string description, DateTime date, int userId)
+        public Announcement(int announcementId, int type, string description, string date, int userId)
         {
             this.AnnouncementId = announcementId;
             this.Type = type;

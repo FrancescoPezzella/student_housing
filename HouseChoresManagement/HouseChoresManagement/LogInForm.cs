@@ -20,9 +20,9 @@ namespace HouseChoresManagement
 
         private void btnGoToRegister_Click(object sender, EventArgs e)
         {
+            this.Hide();
             RegisterForm registerForm = new RegisterForm();
             registerForm.ShowDialog();
-            this.Close();
         }
 
         private void btnLogIn_Click(object sender, EventArgs e)
@@ -32,9 +32,9 @@ namespace HouseChoresManagement
             if (message == "")
             {
                 MessageBox.Show($"Welcome {GlobalUser.CurrentUser.Username}");
+                this.Hide();
                 Dashboard dashboard = new Dashboard();
                 dashboard.ShowDialog();
-                this.Close();
             }
             else
             {

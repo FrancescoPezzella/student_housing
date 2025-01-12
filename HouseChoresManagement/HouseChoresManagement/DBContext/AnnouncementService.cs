@@ -57,9 +57,9 @@ namespace HouseChoresManagement.DBContext
 
             while (reader.Read())
             {
-                if (int.TryParse(reader["AnnouncementId"].ToString(), out int announcementId) && int.TryParse(reader["Type"].ToString(), out int type) && DateTime.TryParse(reader["Date"].ToString(), out DateTime date) && int.TryParse(reader["UserId"].ToString(), out int userId))
+                if (int.TryParse(reader["AnnouncementId"].ToString(), out int announcementId) && int.TryParse(reader["Type"].ToString(), out int type) && int.TryParse(reader["UserId"].ToString(), out int userId))
                 {
-                    announcements.Add(new Announcement(announcementId, type, reader["Description"].ToString(), date, userId));
+                    announcements.Add(new Announcement(announcementId, type, reader["Description"].ToString(), reader["Date"].ToString(), userId));
                 }
             }
 

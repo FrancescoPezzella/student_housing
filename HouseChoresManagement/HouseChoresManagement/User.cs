@@ -9,6 +9,7 @@ namespace HouseChoresManagement
     [Serializable]
     public class User
     {
+        public int UserId { get; set; }
         public string FirstName { get; set; }
         public string LastName { get; set; }
         public string Username { get; set; }
@@ -18,6 +19,17 @@ namespace HouseChoresManagement
 
         public User(string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
         {
+            this.FirstName = firstName;
+            this.LastName = lastName;
+            this.Username = username;
+            this.Email = email;
+            this.Password = password;
+            this.DateOfBirth = dateOfBirth;
+        }
+
+        public User(int userId, string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
+        {
+            this.UserId = userId;
             this.FirstName = firstName;
             this.LastName = lastName;
             this.Username = username;

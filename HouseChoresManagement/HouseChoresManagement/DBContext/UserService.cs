@@ -55,7 +55,7 @@ namespace HouseChoresManagement.DBContext
         {
             users.Clear();
 
-            string sql = "SELECT FirstName, LastName, Username, Email, Password, DateOfBirth FROM [User]";
+            string sql = "SELECT UserId, FirstName, LastName, Username, Email, Password, DateOfBirth FROM [User]";
 
             using SqlCommand cmd = new SqlCommand(sql, conn);
 
@@ -65,9 +65,9 @@ namespace HouseChoresManagement.DBContext
 
             while (reader.Read())
             {
-                if (DateTime.TryParse(reader["DateOfBirth"].ToString(), out DateTime dateOfBirth))
+                if (int.TryParse(reader["UserId"].ToString(), out int userId) && DateTime.TryParse(reader["DateOfBirth"].ToString(), out DateTime dateOfBirth))
                 {
-                    users.Add(new User(reader["FirstName"].ToString(), reader["LastName"].ToString(), reader["Username"].ToString(), reader["Email"].ToString(), reader["Password"].ToString(), dateOfBirth));
+                    users.Add(new User(userId, reader["FirstName"].ToString(), reader["LastName"].ToString(), reader["Username"].ToString(), reader["Email"].ToString(), reader["Password"].ToString(), dateOfBirth));
                 }
             }
 
