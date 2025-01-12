@@ -1,88 +1,69 @@
-﻿namespace HouseChoresManagement
+﻿using System.Reflection;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace HouseChoresManagement
 {
     public partial class CurrentAnnouncements : Form
     {
-        private Label header;
-        private GroupBox announcementBox;
-        private Button goBackButton;
-        private Label dateLabel;
-        string formattedDate;
+        private DateTime date;
+        private AnnouncementsManager announcementsManager = AnnouncementsManager.Instance;
+
         public CurrentAnnouncements(DateTime date)
         {
             InitializeComponent();
-            this.Width = 775;
-            this.BackColor = Color.FromArgb(46, 51, 73);
-            formattedDate = GetDateWithSuffix(date);
-            this.FormClosing += CurrentAnnouncementForm_FormClosing;
+            this.date = date;
 
-            InitializeUI();
+            groupBox1.Text = $"All announcements for {date.ToString("yyyy-MM-dd")}";
+            listViewCurrentAnn.Visible = false;
+            lblNoAnns.Visible = true;
+
+            LoadAnnouncement();
         }
-        private string GetDateWithSuffix(DateTime date)
+
+        private void LoadAnnouncement()
         {
-            int day = date.Day;
-            string suffix;
-            if (day % 100 >= 11 && day % 100 <= 13)
+            List<Announcement> currentAnns = announcementsManager.GetAnnouncements(date, GlobalUser.CurrentUser);
+            if (currentAnns.Count != 0)
             {
-                suffix = "th";
-            }
-            else
-            {
-                switch (day % 10)
+                listViewCurrentAnn.Visible = true;
+                lblNoAnns.Visible = false;
+                listViewCurrentAnn.Items.Clear();
+
+                foreach (Announcement ann in currentAnns)
                 {
-                    case 1: suffix = "st"; break;
-                    case 2: suffix = "nd"; break;
-                    case 3: suffix = "rd"; break;
-                    default: suffix = "th"; break;
+                    ListViewItem row = new ListViewItem($"{ann.AnnouncementType}");
+                    row.SubItems.Add($"{ann.AnnouncementDescription}");
+
+                    listViewCurrentAnn.Items.Add(row);
                 }
             }
-            return $"{date:MMMM d}{suffix}, {date:yyyy}";
         }
-        private void InitializeUI()
+
+        private void listViewCurrentAnn_DoubleClick(object sender, EventArgs e)
         {
-            header = new Label()
+            if (listViewCurrentAnn.SelectedItems.Count > 0)
             {
-                Dock = DockStyle.Top,
-                Height = 50,
-                BackColor = Color.LightGray
-            };
-            this.Controls.Add(header);
+                ListViewItem selectedItem = listViewCurrentAnn.SelectedItems[0];
 
-            dateLabel = new Label()
-            {
-                Height = 25,
-                AutoSize = true,
-                ForeColor = Color.Black,
-                Font = new Font("Times New Roman", 16, FontStyle.Bold),
-                Text = $"{formattedDate}"
-            };
-            header.Controls.Add(dateLabel);
+                DialogResult result = MessageBox.Show(
+                    $"Do you want to delete this announcement?\n\n {selectedItem.SubItems[0].Text} - {selectedItem.SubItems[1].Text}",
+                    "Confirm Deletion",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning
+                );
 
-            announcementBox = new GroupBox()
-            {
-                Height = 400,
-                Width = 650,
-                Location = new Point(50, header.Bottom),
-                Text = "No announcements",
-                Font = new Font("Times New Roman", 14, FontStyle.Bold),
-                ForeColor = Color.FromArgb(255, 255, 255)
+                if (result == DialogResult.Yes)
+                {
+                    listViewCurrentAnn.Items.Remove(selectedItem);
+                    string deletedDescription = selectedItem.SubItems[1].Text;
 
-            };
-            this.Controls.Add(announcementBox);
+                    Announcement deletedAnn = announcementsManager.GetAnnouncements().FirstOrDefault(a => a.AnnouncementDescription == deletedDescription);
+                    announcementsManager.RemoveAnnouncement(deletedAnn);
 
-            header.Controls.Add(goBackButton);
-
-        }
-        private void CurrentAnnouncementForm_FormClosing(object sender, FormClosingEventArgs e)
-        {
-            this.Hide();
-            this.ShowInTaskbar = false;
-            e.Cancel = true;
-            CalendarForm calendar = new CalendarForm();
-            calendar.ShowDialog();
-        }
-        private void CurrentAnnouncements_Load(object sender, EventArgs e)
-        {
-
+                    LoadAnnouncement();
+                    MessageBox.Show("Announcement deleted successfully.");
+                }
+            }
         }
     }
 }

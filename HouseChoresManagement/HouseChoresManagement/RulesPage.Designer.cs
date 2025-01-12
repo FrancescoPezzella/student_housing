@@ -29,78 +29,92 @@
         private void InitializeComponent()
         {
             lbRules = new Label();
-            lbRule1 = new Label();
-            btReturnToDashboard = new Button();
-            button1 = new Button();
+            listBox1 = new ListBox();
+            btnNewRule = new Button();
+            lblNewRule = new Label();
+            rtbNewRule = new RichTextBox();
+            btnConfirmRule = new Button();
             SuspendLayout();
             // 
             // lbRules
             // 
             lbRules.AutoSize = true;
             lbRules.Font = new Font("Microsoft Sans Serif", 28.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbRules.ForeColor = SystemColors.ButtonFace;
-            lbRules.Location = new Point(486, 69);
+            lbRules.ForeColor = Color.RoyalBlue;
+            lbRules.Location = new Point(42, 45);
             lbRules.Margin = new Padding(5, 0, 5, 0);
             lbRules.Name = "lbRules";
-            lbRules.Size = new Size(752, 86);
+            lbRules.Size = new Size(734, 86);
             lbRules.TabIndex = 0;
-            lbRules.Text = "These are our rules!!!";
+            lbRules.Text = "HOUSE RULES >>>";
             // 
-            // lbRule1
+            // listBox1
             // 
-            lbRule1.AutoSize = true;
-            lbRule1.Font = new Font("Microsoft Sans Serif", 20F);
-            lbRule1.ForeColor = SystemColors.ButtonFace;
-            lbRule1.Location = new Point(81, 249);
-            lbRule1.Margin = new Padding(5, 0, 5, 0);
-            lbRule1.Name = "lbRule1";
-            lbRule1.Size = new Size(552, 63);
-            lbRule1.TabIndex = 1;
-            lbRule1.Text = "..rules to be displayed";
+            listBox1.Font = new Font("Segoe UI", 14F);
+            listBox1.ForeColor = Color.RoyalBlue;
+            listBox1.FormattingEnabled = true;
+            listBox1.ItemHeight = 50;
+            listBox1.Location = new Point(56, 179);
+            listBox1.Name = "listBox1";
+            listBox1.Size = new Size(1556, 804);
+            listBox1.TabIndex = 8;
+            listBox1.DoubleClick += listBox1_DoubleClick;
             // 
-            // btReturnToDashboard
+            // btnNewRule
             // 
-            btReturnToDashboard.FlatAppearance.BorderSize = 0;
-            btReturnToDashboard.FlatStyle = FlatStyle.Flat;
-            btReturnToDashboard.Font = new Font("Nirmala UI", 16F, FontStyle.Bold);
-            btReturnToDashboard.ForeColor = Color.FromArgb(0, 126, 249);
-            btReturnToDashboard.Location = new Point(681, 1019);
-            btReturnToDashboard.Margin = new Padding(5);
-            btReturnToDashboard.Name = "btReturnToDashboard";
-            btReturnToDashboard.Size = new Size(302, 80);
-            btReturnToDashboard.TabIndex = 6;
-            btReturnToDashboard.Text = "Return";
-            btReturnToDashboard.UseVisualStyleBackColor = true;
-            btReturnToDashboard.Click += btReturnToDashboard_Click;
+            btnNewRule.Location = new Point(1430, 62);
+            btnNewRule.Name = "btnNewRule";
+            btnNewRule.Size = new Size(182, 69);
+            btnNewRule.TabIndex = 9;
+            btnNewRule.Text = "Add rule";
+            btnNewRule.UseVisualStyleBackColor = true;
+            btnNewRule.Click += btnAddRule_Click;
             // 
-            // button1
+            // lblNewRule
             // 
-            button1.FlatAppearance.BorderSize = 0;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Nirmala UI", 12F, FontStyle.Bold);
-            button1.ForeColor = Color.FromArgb(0, 126, 249);
-            button1.Location = new Point(1337, 19);
-            button1.Margin = new Padding(5);
-            button1.Name = "button1";
-            button1.Size = new Size(325, 80);
-            button1.TabIndex = 7;
-            button1.Text = "Change Rules";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += btAddRules_Click;
+            lblNewRule.AutoSize = true;
+            lblNewRule.ForeColor = Color.Gray;
+            lblNewRule.Location = new Point(932, 62);
+            lblNewRule.Name = "lblNewRule";
+            lblNewRule.Size = new Size(115, 32);
+            lblNewRule.TabIndex = 10;
+            lblNewRule.Text = "New rule:";
             // 
-            // Rules
+            // rtbNewRule
+            // 
+            rtbNewRule.Location = new Point(1069, 62);
+            rtbNewRule.Name = "rtbNewRule";
+            rtbNewRule.Size = new Size(331, 69);
+            rtbNewRule.TabIndex = 11;
+            rtbNewRule.Text = "";
+            // 
+            // btnConfirmRule
+            // 
+            btnConfirmRule.Location = new Point(1430, 62);
+            btnConfirmRule.Name = "btnConfirmRule";
+            btnConfirmRule.Size = new Size(182, 69);
+            btnConfirmRule.TabIndex = 12;
+            btnConfirmRule.Text = "Confirm";
+            btnConfirmRule.UseVisualStyleBackColor = true;
+            btnConfirmRule.Click += btnConfirmRule_Click;
+            // 
+            // RulesPage
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(24, 30, 54);
-            ClientSize = new Size(1682, 1118);
-            Controls.Add(button1);
-            Controls.Add(btReturnToDashboard);
-            Controls.Add(lbRule1);
+            ClientSize = new Size(1668, 1055);
+            Controls.Add(btnConfirmRule);
+            Controls.Add(rtbNewRule);
+            Controls.Add(lblNewRule);
+            Controls.Add(btnNewRule);
+            Controls.Add(listBox1);
             Controls.Add(lbRules);
+            ForeColor = SystemColors.ControlDarkDark;
             Margin = new Padding(5);
-            Name = "Rules";
+            Name = "RulesPage";
             Text = "Rules";
+            FormClosing += RulesPage_FormClosing;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -108,17 +122,19 @@
         #endregion
 
         private Label lbRules;
-        private Label lbRule1;
         private Label lbRule2;
         private Label lbRule3;
         private Label lbRule4;
         private Label lbRule5;
-        private Button btReturnToDashboard;
-        private Button button1;
         private Label lbRule6;
         private Label lbRule7;
         private Label lbRule8;
         private Label lbRule9;
         private Label label1;
+        private ListBox listBox1;
+        private Button btnNewRule;
+        private Label lblNewRule;
+        private RichTextBox rtbNewRule;
+        private Button btnConfirmRule;
     }
 }

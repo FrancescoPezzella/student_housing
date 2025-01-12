@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace HouseChoresManagement
 {
@@ -24,6 +25,11 @@ namespace HouseChoresManagement
             this.Email = email;
             this.Password = password;
             this.DateOfBirth = dateOfBirth;
+        }
+
+        public User(string username)
+        {
+            this.Username = username;
         }
 
         public User() { }
