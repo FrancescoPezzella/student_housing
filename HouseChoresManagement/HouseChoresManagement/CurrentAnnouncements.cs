@@ -38,15 +38,11 @@ namespace HouseChoresManagement
                     if (announcement.Date == formattedDate)
                     {
                         ListViewItem row = new ListViewItem($"{(AnnouncementTypes)announcement.Type}");
-                        row.SubItems.Add($"{announcement.Date}");
+                        row.SubItems.Add($"{announcement.Description}");
+                        row.SubItems.Add($"{announcement.AnnouncementId}");
 
                         listViewCurrentAnn.Items.Add(row);
                     }
-                    // Announcement deletedAnn = announcementsManager.GetAnnouncements().FirstOrDefault(a => a.AnnouncementDescription == deletedDescription);
-                    //announcementsManager.RemoveAnnouncement(deletedAnn);
-
-                     LoadAnnouncement();
-                     MessageBox.Show("Announcement deleted successfully.");
                 }
             }
         }
@@ -92,6 +88,12 @@ namespace HouseChoresManagement
                 {
                     listViewCurrentAnn.Items.Remove(selectedItem);
 
+                    if (int.TryParse(selectedItem.SubItems[2].Text, out int announcementToDeleteId))
+                    {
+                        AnnouncementService.DeleteAnnouncement(announcementToDeleteId);
+                        MessageBox.Show("Announcement deleted successfully.");
+                        LoadAnnouncement();
+                    }
                 }
             }
 
@@ -106,7 +108,7 @@ namespace HouseChoresManagement
         }
         private void CurrentAnnouncements_Load(object sender, EventArgs e)
         {
-            
+
         }
     }
 }

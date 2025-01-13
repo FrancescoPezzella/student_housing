@@ -17,7 +17,17 @@ namespace HouseChoresManagement
 
         private void btnSubmit_Click(object sender, EventArgs e)
         {
-            string complainerName = txbComplainerName.Text;
+            string complainerName = "";
+
+            if (txbComplainerName.Text == GlobalUser.CurrentUser.Username)
+            {
+                complainerName = txbComplainerName.Text;
+            }
+            else
+            {
+                MessageBox.Show("Wrong username. Please input your real username");
+            }
+
             int complainerId = GlobalUser.CurrentUser.UserId;
             string accusedName = txbAccusedName.Text;
 
@@ -43,11 +53,15 @@ namespace HouseChoresManagement
             else
             {   
                 // Named complaint
-                newComplaint = new Complaint(accusedName, description, complainerId); 
+                newComplaint = new Complaint(complainerName,accusedName, description, complainerId); 
             }
 
             //serializationComplaint.AddComplaint(newComplaint);
             ComplaintService.SaveComplaint(newComplaint);
+
+            MessageBox.Show("Complaint created successfully");
+
+            this.Hide();
         }
     }
 }

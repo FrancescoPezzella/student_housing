@@ -58,5 +58,20 @@ namespace HouseChoresManagement.DBContext
 
             conn.Close();
         }
+
+        public static void DeleteAnnouncement(int announcementId)
+        {
+            string sql = "DELETE FROM Announcement WHERE AnnouncementId = @announcementId;";
+
+            using SqlCommand cmd = new SqlCommand(sql, conn);
+
+            cmd.Parameters.AddWithValue("@announcementId", announcementId);
+
+            conn.Open();
+
+            int result = cmd.ExecuteNonQuery();
+
+            conn.Close();
+        }
     }
 }

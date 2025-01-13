@@ -18,17 +18,17 @@ namespace HouseChoresManagement
 
         private void btnYes_Click(object sender, EventArgs e)
         {
-            clickCount++;
+            //clickCount++;
 
-            if (clickCount == 1) { btnYes.Location = new Point(805, 446); }
+            /*if (clickCount == 1) { btnYes.Location = new Point(805, 446); }
             else if (clickCount == 2) { btnYes.Location = new Point(97, 367); }
             else if (clickCount == 3) { btnYes.Location = new Point(16, 16); }
             else if (clickCount == 4) { btnYes.Location = new Point(423, 219); }
             else
-            {
+            {*/
                 WriteComplaintForm writeComplaintForn = new WriteComplaintForm();
                 writeComplaintForn.Show();
-            }
+            //}
         }
 
         private void btnNo_Click(object sender, EventArgs e)

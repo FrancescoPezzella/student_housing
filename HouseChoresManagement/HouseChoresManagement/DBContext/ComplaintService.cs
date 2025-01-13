@@ -25,7 +25,7 @@ namespace HouseChoresManagement.DBContext
             using SqlCommand cmd = new SqlCommand(sql, conn);
 
             cmd.Parameters.AddWithValue("@complaint", complaint.Description);
-            cmd.Parameters.AddWithValue("@accusedName", complaint.ComplainerName);
+            cmd.Parameters.AddWithValue("@accusedName", complaint.AccusedName);
             cmd.Parameters.AddWithValue("@userId", complaint.UserId);
 
             conn.Open();

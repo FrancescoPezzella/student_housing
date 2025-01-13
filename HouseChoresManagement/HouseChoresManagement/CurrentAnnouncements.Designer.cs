@@ -33,19 +33,21 @@
             columnHeader2 = new ColumnHeader();
             groupBox1 = new GroupBox();
             lblNoAnns = new Label();
+            columnHeader3 = new ColumnHeader();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
             // listViewCurrentAnn
             // 
-            listViewCurrentAnn.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2 });
+            listViewCurrentAnn.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3 });
             listViewCurrentAnn.Dock = DockStyle.Fill;
             listViewCurrentAnn.ForeColor = Color.Black;
             listViewCurrentAnn.FullRowSelect = true;
             listViewCurrentAnn.GridLines = true;
-            listViewCurrentAnn.Location = new Point(3, 43);
+            listViewCurrentAnn.Location = new Point(2, 21);
+            listViewCurrentAnn.Margin = new Padding(2, 1, 2, 1);
             listViewCurrentAnn.Name = "listViewCurrentAnn";
-            listViewCurrentAnn.Size = new Size(1408, 772);
+            listViewCurrentAnn.Size = new Size(757, 361);
             listViewCurrentAnn.TabIndex = 0;
             listViewCurrentAnn.UseCompatibleStateImageBehavior = false;
             listViewCurrentAnn.View = View.Details;
@@ -66,9 +68,11 @@
             groupBox1.Controls.Add(lblNoAnns);
             groupBox1.Controls.Add(listViewCurrentAnn);
             groupBox1.Font = new Font("Segoe UI", 11F);
-            groupBox1.Location = new Point(12, 55);
+            groupBox1.Location = new Point(6, 26);
+            groupBox1.Margin = new Padding(2, 1, 2, 1);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(1414, 818);
+            groupBox1.Padding = new Padding(2, 1, 2, 1);
+            groupBox1.Size = new Size(761, 383);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Announcements for the day";
@@ -77,19 +81,24 @@
             // 
             lblNoAnns.AutoSize = true;
             lblNoAnns.Font = new Font("Segoe UI", 13F);
-            lblNoAnns.Location = new Point(311, 375);
+            lblNoAnns.Location = new Point(167, 176);
+            lblNoAnns.Margin = new Padding(2, 0, 2, 0);
             lblNoAnns.Name = "lblNoAnns";
-            lblNoAnns.Size = new Size(722, 47);
+            lblNoAnns.Size = new Size(370, 25);
             lblNoAnns.TabIndex = 1;
             lblNoAnns.Text = "No announcements are assigned for this day.";
             // 
+            // columnHeader3
+            // 
+            columnHeader3.Text = "Id";
+            // 
             // CurrentAnnouncements
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1431, 885);
+            ClientSize = new Size(769, 415);
             Controls.Add(groupBox1);
-            Margin = new Padding(5);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "CurrentAnnouncements";
             Text = "CurrentAnnouncements";
             groupBox1.ResumeLayout(false);
@@ -104,5 +113,6 @@
         private ColumnHeader columnHeader1;
         private ColumnHeader columnHeader2;
         private Label lblNoAnns;
+        private ColumnHeader columnHeader3;
     }
 }

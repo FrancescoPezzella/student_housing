@@ -21,8 +21,9 @@ namespace HouseChoresManagement.Complaints
             UserId = userId;
         }
 
-        public Complaint(string accusedName, string description, int userId)
+        public Complaint(string complainerName, string accusedName, string description, int userId)
         {
+            ComplainerName = complainerName;
             AccusedName = accusedName;
             Description = description;
             UserId = userId;
