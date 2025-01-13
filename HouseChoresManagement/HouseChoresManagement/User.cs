@@ -7,7 +7,6 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace HouseChoresManagement
 {
-    [Serializable]
     public class User
     {
         public int UserId { get; set; }

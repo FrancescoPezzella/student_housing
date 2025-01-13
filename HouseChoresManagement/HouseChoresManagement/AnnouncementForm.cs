@@ -43,7 +43,7 @@ namespace HouseChoresManagement
             {
                 MessageBox.Show($"Announcement created successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                Announcement annnouncement = new Announcement(cbbAnnouncements.SelectedIndex - 1, textBox.Text, formattedDate, GlobalUser.CurrentUser.UserId);
+                Announcement annnouncement = new Announcement(cbbAnnouncementTypes.SelectedIndex - 1, rtbDescription.Text, formattedDate, GlobalUser.CurrentUser.UserId);
 
                 AnnouncementService.SaveAnnouncement(annnouncement);
 
@@ -51,37 +51,6 @@ namespace HouseChoresManagement
                 this.Hide();
                 this.ShowInTaskbar = false;
                 dashboard.ShowDialog();
-            }
-        }
-        private void cbbAnnouncements_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            ComboBox comboBox = sender as ComboBox;
-            string selectedItem = comboBox.SelectedItem.ToString();
-            if (selectedItem == "Event")
-            {
-                DialogResult result = MessageBox.Show(
-                    $"You must also create a poll for the event. Proceed?",
-                    "Confirm",
-                    MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Question
-                );
-                
-                if (Enum.TryParse(cbbAnnouncementTypes.SelectedItem.ToString(), out AnnouncementTypes type))
-                {
-                    string description = rtbDescription.Text;
-
-                    Announcement announcement = new Announcement(type, description, selectedDate, GlobalUser.CurrentUser);
-                    announcementsManager.AddAnnouncement(announcement);
-
-                    MessageBox.Show($"Announcement created successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    Dashboard dashboard = new Dashboard();
-
-                    dashboard.UpdateChoresUI();
-                    this.Hide();
-
-                    this.ShowInTaskbar = false;
-                    dashboard.ShowDialog();
-                }
             }
         }
 
