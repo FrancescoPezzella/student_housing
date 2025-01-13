@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 using HouseChoresManagement.Complaints;
+using HouseChoresManagement.DBContext;
 
 namespace HouseChoresManagement
 {
@@ -17,6 +18,7 @@ namespace HouseChoresManagement
         private void btnSubmit_Click(object sender, EventArgs e)
         {
             string complainerName = txbComplainerName.Text;
+            int complainerId = GlobalUser.CurrentUser.UserId;
             string accusedName = txbAccusedName.Text;
 
             if (string.IsNullOrEmpty(accusedName))
@@ -41,10 +43,11 @@ namespace HouseChoresManagement
             else
             {   
                 // Named complaint
-                newComplaint = new Complaint(complainerName, accusedName, description); 
+                newComplaint = new Complaint(accusedName, description, complainerId); 
             }
 
-            serializationComplaint.AddComplaint(newComplaint);
+            //serializationComplaint.AddComplaint(newComplaint);
+            ComplaintService.SaveComplaint(newComplaint);
         }
     }
 }

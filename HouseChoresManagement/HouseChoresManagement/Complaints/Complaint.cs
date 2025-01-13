@@ -1,28 +1,38 @@
-﻿using System.Runtime.Serialization;
+﻿using HouseChoresManagement.DBContext;
+using System.Runtime.Serialization;
 
 namespace HouseChoresManagement.Complaints
 {
     [DataContract]
     public class Complaint
     {
-        [DataMember]
+        public int ComplaintId { get; set; }
         public string ComplainerName { get; private set; }
-        [DataMember]
         public string AccusedName { get; private set; }
-        [DataMember]
         public string Description { get; private set; }
+        public int UserId { get; set; }
 
-        public Complaint(string complainerName, string accusedName, string description)
+        public Complaint(int complaintId ,string complainerName, string accusedName, string description,int userId)
         {
+            ComplaintId = complaintId;
             ComplainerName = complainerName;
             AccusedName = accusedName;
             Description = description;
+            UserId = userId;
+        }
+
+        public Complaint(string accusedName, string description, int userId)
+        {
+            AccusedName = accusedName;
+            Description = description;
+            UserId = userId;
         }
         public Complaint(string accusedName, string description)
         {
             ComplainerName = "Anonymous";
             AccusedName = accusedName;
             Description = description;
+            UserId = 0;
         }
 
         public string GetInfo()

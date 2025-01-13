@@ -14,14 +14,9 @@ namespace HouseChoresManagement.DBContext
 
         private static SqlConnection conn = new SqlConnection("Server=mssqlstud.fhict.local;Database=dbi549842_housing;User Id=dbi549842_housing;Password=;TrustServerCertificate=True;");
 
-        public static string SaveAnnouncement(Announcement announcement)
+        public static void SaveAnnouncement(Announcement announcement)
         {
             GetAnnouncements();
-
-            if (announcements.Contains(announcement))
-            {
-                return "This announcement already exists";
-            }
 
             announcements.Add(announcement);
 
@@ -39,8 +34,6 @@ namespace HouseChoresManagement.DBContext
             int result = cmd.ExecuteNonQuery();
 
             conn.Close();
-
-            return "Account created successfully";
         }
 
         public static void GetAnnouncements()

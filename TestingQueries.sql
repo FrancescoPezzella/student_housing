@@ -39,3 +39,23 @@ TRUNCATE TABLE Announcement
 SELECT * FROM Complaint
 
 SELECT * FROM Announcement
+
+SELECT ComplaintId, Complaint, AccusedName, Username,Complaint.UserId
+FROM Complaint 
+INNER JOIN [User] 
+ON Complaint.UserId = [User].UserId
+
+INSERT INTO Complaint (Complaint, AccusedName, UserId) VALUES ('Testing the complaints', 'Ivelin', NULL)
+
+SELECT 
+    ComplaintId, 
+    Complaint, 
+    AccusedName, 
+    ISNULL(Username, 'Anonymous') AS Username, 
+    ISNULL(Complaint.UserId, 0) AS UserId
+FROM 
+    Complaint
+LEFT JOIN 
+    [User] 
+ON 
+    Complaint.UserId = [User].UserId;

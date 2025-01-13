@@ -1,5 +1,6 @@
 ﻿using System;
 using HouseChoresManagement.Complaints;
+using HouseChoresManagement.DBContext;
 
 namespace HouseChoresManagement
 {
@@ -44,10 +45,11 @@ namespace HouseChoresManagement
             try
             {
                 listComplaints.Items.Clear();
-                serializationComplaint.LoadData();
-                Complaint[] complaints = serializationComplaint.GetAvailableComplaints();
+                //serializationComplaint.LoadData();
+                ComplaintService.GetComplaints();
+                //Complaint[] complaints = serializationComplaint.GetAvailableComplaints();
 
-                foreach (var complaint in complaints)
+                foreach (Complaint complaint in ComplaintService.complaints)
                 {
                     ListViewItem item1 = new ListViewItem(complaint.ComplainerName);
                     item1.SubItems.Add(complaint.AccusedName);
