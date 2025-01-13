@@ -44,6 +44,8 @@ namespace HouseChoresManagement
 
             try
             {
+
+                listComplaints.Visible = true;
                 listComplaints.Items.Clear();
                 //serializationComplaint.LoadData();
                 ComplaintService.GetComplaints();
@@ -51,11 +53,11 @@ namespace HouseChoresManagement
 
                 foreach (Complaint complaint in ComplaintService.complaints)
                 {
-                    ListViewItem item1 = new ListViewItem(complaint.ComplainerName);
-                    item1.SubItems.Add(complaint.AccusedName);
-                    item1.SubItems.Add(complaint.Description);
+                    ListViewItem row = new ListViewItem($"{complaint.ComplainerName}");
+                    row.SubItems.Add($"{complaint.AccusedName}");
+                    row.SubItems.Add($"{complaint.Description}");
 
-                    listComplaints.Items.Add(item1);
+                    listComplaints.Items.Add(row);
                 }
             }
             catch (Exception ex)

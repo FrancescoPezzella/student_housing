@@ -6,12 +6,13 @@ namespace HouseChoresManagement
     {
         private DateTime selectedDate;
         private string formattedDate;
-        private AnnouncementsManager announcementsManager = AnnouncementsManager.Instance;
+        //private AnnouncementsManager announcementsManager = AnnouncementsManager.Instance;
 
         public AnnouncementForm(DateTime date)
         {
             //this.FormClosing += CalendarForm_FormClosing;
             this.selectedDate = date;
+            formattedDate = GetDateWithSuffix(date);
 
             InitializeComponent();
         }
@@ -26,6 +27,29 @@ namespace HouseChoresManagement
         //
         //    calendar.ShowDialog();
         //}
+
+        private string GetDateWithSuffix(DateTime date)
+        {
+            int day = date.Day;
+            string suffix;
+            if (day % 100 >= 11 && day % 100 <= 13)
+            {
+                suffix = "th";
+            }
+            else
+            {
+                switch (day % 10)
+                {
+                    case 1: suffix = "st"; break;
+                    case 2: suffix = "nd"; break;
+                    case 3: suffix = "rd"; break;
+                    default: suffix = "th"; break;
+                }
+            }
+
+            return $"{date:MMMM d}{suffix}, {date:yyyy}";
+        }
+
 
         private void btCreateAnnouncement_Click(object sender, EventArgs e)
         {
@@ -43,7 +67,7 @@ namespace HouseChoresManagement
             {
                 MessageBox.Show($"Announcement created successfully", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                Announcement annnouncement = new Announcement(cbbAnnouncementTypes.SelectedIndex - 1, rtbDescription.Text, formattedDate, GlobalUser.CurrentUser.UserId);
+                Announcement annnouncement = new Announcement(cbbAnnouncementTypes.SelectedIndex, rtbDescription.Text, formattedDate, GlobalUser.CurrentUser.UserId);
 
                 AnnouncementService.SaveAnnouncement(annnouncement);
 

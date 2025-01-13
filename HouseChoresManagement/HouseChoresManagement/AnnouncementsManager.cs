@@ -9,7 +9,7 @@ namespace HouseChoresManagement
 {
     public class AnnouncementsManager
     {
-        private static AnnouncementsManager _instance;
+        /*private static AnnouncementsManager _instance;
         private List<Announcement> allAnnouncements = new List<Announcement>();
         private List<User> allUsers = new List<User>();
         public List<Announcement> CompletedPersonalChores { get; set; } = new List<Announcement>();
@@ -136,7 +136,7 @@ namespace HouseChoresManagement
                     }
                 }
             }
-        }
+        }*/
     }
 }
 

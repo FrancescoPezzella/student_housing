@@ -2,7 +2,7 @@ namespace HouseChoresManagement
 {
     public partial class Dashboard : Form
     {
-        private AnnouncementsManager annsManager = AnnouncementsManager.Instance;
+        //private AnnouncementsManager annsManager = AnnouncementsManager.Instance;
 
         public Dashboard()
         {
@@ -50,7 +50,7 @@ namespace HouseChoresManagement
             listViewPeoplesChores.Visible = true;
             label1.Visible = false;
 
-            foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, AnnouncementTypes.Responsibility))
+            /*foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, AnnouncementTypes.Responsibility))
             {
                 if (ann.AssignedUser != GlobalUser.CurrentUser)
                 {
@@ -86,12 +86,12 @@ namespace HouseChoresManagement
                 row.SubItems.Add($"{ann.AnnouncementDescription}");
 
                 listViewAnnouncements.Items.Add(row);
-            }
+            }*/
         }
 
         private void checkedListBox1_ItemCheck(object sender, ItemCheckEventArgs e)
         {
-            if (e.NewValue == CheckState.Checked)
+            /*if (e.NewValue == CheckState.Checked)
             {
                 if (checkedListBox1.CheckedItems.Count + 1 == checkedListBox1.Items.Count)
                 {
@@ -107,7 +107,7 @@ namespace HouseChoresManagement
                     label1.Visible = true;
                     checkedListBox1.Visible = false;
                 }
-            }
+            }*/
         }
     }
 }       

@@ -49,7 +49,7 @@ namespace HouseChoresManagement.DBContext
 
             while (reader.Read())
             {
-                if (int.TryParse(reader["ComplaintId"].ToString(), out int complaintId) && int.TryParse(reader["Type"].ToString(), out int type) && int.TryParse(reader["UserId"].ToString(), out int userId))
+                if (int.TryParse(reader["ComplaintId"].ToString(), out int complaintId) && int.TryParse(reader["UserId"].ToString(), out int userId))
                 {
                     complaints.Add(new Complaint(complaintId, reader["Username"].ToString(), reader["AccusedName"].ToString(), reader["Complaint"].ToString(), userId));
                 }

@@ -15,9 +15,9 @@ namespace HouseChoresManagement
         public string Username { get; set; }
         public string Email { get; set; }
         public string Password { get; set; }
-        public string DateOfBirth { get; set; }
+        public DateTime DateOfBirth { get; set; }
 
-        public User(string firstName, string lastName, string username, string email, string password, string dateOfBirth)
+        public User(string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
         {
             this.FirstName = firstName;
             this.LastName = lastName;
@@ -27,7 +27,7 @@ namespace HouseChoresManagement
             this.DateOfBirth = dateOfBirth;
         }
 
-        public User(int userId, string firstName, string lastName, string username, string email, string password, string dateOfBirth)
+        public User(int userId, string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
         {
             this.UserId = userId;
             this.FirstName = firstName;
