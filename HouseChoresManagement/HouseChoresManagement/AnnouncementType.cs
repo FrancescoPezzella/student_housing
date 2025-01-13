@@ -1,6 +1,6 @@
 ﻿namespace HouseChoresManagement
 {
-    enum AnnouncementTypes
+    public enum AnnouncementTypes
     {
         Responsibility,
         Event,

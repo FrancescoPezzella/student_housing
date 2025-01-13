@@ -2,115 +2,47 @@
 {
     public class RulesManager
     {
-        private Dictionary<int, string> rulesCollection = new Dictionary<int, string>();
+        private List<string> rulesCollection = new List<string>();
         private int ruleCounter;
-
-        public RulesManager()
-        {
-            ruleCounter = LastRuleIndex();
-        }
 
         public void AddRule(string newRuleDescriprion)
         {
-            this.ruleCounter++;
-
-            rulesCollection.Add(this.ruleCounter, newRuleDescriprion);
-            SaveChangesToStorage();
+            rulesCollection.Add(newRuleDescriprion);
+            SaveToCSV();
         }
 
-
-        public void EditRule(int ruleNumber, string newRuleDescriprion)
+        public void DeleteRule(int ruleIndex)
         {
-            if (rulesCollection.ContainsKey(ruleNumber))
-            {
-                rulesCollection[ruleNumber] = newRuleDescriprion;
-            }
-
-            SaveChangesToStorage();
+            rulesCollection.RemoveAt(ruleIndex);
+            SaveToCSV();
         }
 
-
-        public void DeleteRule(int ruleNumber)
+        public List<string> GetRulesFromCSV()
         {
-            if (rulesCollection.ContainsKey(ruleNumber))
-            {
-                rulesCollection.Remove(ruleNumber);
-                UpdateIndexes();
-            }
+            rulesCollection.Clear();
 
-            SaveChangesToStorage();
-        }
-
-
-        private void UpdateIndexes()
-        {
-            int counter = 0;
-            var updatedRules = new Dictionary<int, string>();
-
-            foreach (var pair in rulesCollection)
-            {
-                counter++;
-                updatedRules[counter] = pair.Value;
-            }
-            this.ruleCounter = counter;
-            this.rulesCollection = updatedRules;
-        }
-
-
-        public Dictionary<int, string> GetStoredRules()
-        {
             string filePath = "rules.csv";
             string[] lines = File.ReadAllLines(filePath);
 
-            for (int i = 1; i < lines.Length; i++)
+            foreach (string line in lines)
             {
-                string[] columns = lines[i].Split(',');
-                int index = int.Parse(columns[0]);
-                string rule = columns[1];
-
-                rulesCollection[index] = rule;
+                rulesCollection.Add(line.Trim());
             }
-
             return rulesCollection;
         }
 
 
-        private void SaveChangesToStorage()
-        {
-            try
-            {
-                string filePath = "rules.csv";
-                using (StreamWriter writer = new StreamWriter(filePath))
-                {
-                    writer.WriteLine("Index,Rule");
-                    foreach (var entry in rulesCollection)
-                    {
-                        writer.WriteLine($"{entry.Key},{entry.Value}");
-                    }
-                    writer.Flush();
-                }
-                if (!File.Exists(filePath))
-                {
-                    throw new Exception("Failed to save");
-                }
-            }
-            catch (Exception ex)
-            {
-                throw new Exception($"Error saving file: {ex.Message}");
-            }
-        }
-
-        public int LastRuleIndex()
+        private void SaveToCSV()
         {
             string filePath = "rules.csv";
-            string[] lines = File.ReadAllLines(filePath);
-
-            string lastLine = lines[lines.Length - 1];
-            string[] columns = lastLine.Split(',');
-
-            int lastIndex = int.Parse(columns[0]);
-
-            return lastIndex;
+            using (StreamWriter writer = new StreamWriter(filePath))
+            {
+                foreach (string rule in rulesCollection)
+                {
+                    writer.WriteLine(rule);
+                }
+                writer.Flush();
+            }
         }
     }
 }

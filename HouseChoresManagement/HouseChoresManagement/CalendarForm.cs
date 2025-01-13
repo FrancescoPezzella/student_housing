@@ -25,6 +25,7 @@
             InitializeUI();
             PopulateCalendar(current_year, current_month);
         }
+
         private void InitializeUI()
         {
             header = new GroupBox()
@@ -79,8 +80,8 @@
                 Width = this.ClientSize.Width
             };
             this.Controls.Add(calendar);
-
         }
+
         private void NavigatePrevious(object sender, EventArgs e)
         {
             if (current_month == 1)
@@ -94,6 +95,7 @@
             }
             PopulateCalendar(current_year, current_month);
         }
+
         private void NavigateNext(object sender, EventArgs e)
         {
             if (current_month == 12)
@@ -108,14 +110,17 @@
 
             PopulateCalendar(current_year, current_month);
         }
+
         private void CalendarForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             this.Hide();
             this.ShowInTaskbar = false;
             e.Cancel = true;
+
             Dashboard dashboard = new Dashboard();
             dashboard.ShowDialog();
         }
+
         private void PopulateCalendar(int year, int month)
         {
             calendar.SuspendLayout();
@@ -182,6 +187,7 @@
             calendar.ResumeLayout();
             calendar.Show();
         }
+
         private void DayButton_Click(object sender, EventArgs e)
         {
             Button clickedButton = sender as Button;
@@ -195,12 +201,14 @@
                         MessageBoxButtons.YesNoCancel,
                         MessageBoxIcon.Question
                     );
+                    
                     if (result == DialogResult.Yes)
                     {
                         AnnouncementForm announcementForm = new AnnouncementForm(selectedDate);
                         this.Hide();
                         announcementForm.ShowDialog();
                     }
+
                     else if (result == DialogResult.No)
                     {
                         CurrentAnnouncements announcementForm = new CurrentAnnouncements(selectedDate);
@@ -218,7 +226,9 @@
 
         private void CalendarForm_Load(object sender, EventArgs e)
         {
-
+            // Code to initialize the form on load
         }
+
+
     }
 }

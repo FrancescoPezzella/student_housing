@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace HouseChoresManagement
 {
@@ -15,9 +16,9 @@ namespace HouseChoresManagement
         public string Username { get; set; }
         public string Email { get; set; }
         public string Password { get; set; }
-        public DateTime DateOfBirth { get; set; }
+        public string DateOfBirth { get; set; }
 
-        public User(string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
+        public User(string firstName, string lastName, string username, string email, string password, string dateOfBirth)
         {
             this.FirstName = firstName;
             this.LastName = lastName;
@@ -27,7 +28,7 @@ namespace HouseChoresManagement
             this.DateOfBirth = dateOfBirth;
         }
 
-        public User(int userId, string firstName, string lastName, string username, string email, string password, DateTime dateOfBirth)
+        public User(int userId, string firstName, string lastName, string username, string email, string password, string dateOfBirth)
         {
             this.UserId = userId;
             this.FirstName = firstName;
