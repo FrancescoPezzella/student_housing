@@ -1,15 +1,42 @@
+using HouseChoresManagement.DBContext;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
 namespace HouseChoresManagement
 {
     public partial class Dashboard : Form
     {
         //private AnnouncementsManager annsManager = AnnouncementsManager.Instance;
+        private DateTime date = DateTime.Now.Date;
+        private string formattedDate;//check if this has a value
 
         public Dashboard()
         {
             InitializeComponent();
+            formattedDate = GetDateWithSuffix(date);
             UpdateChoresUI();
-
             lblCurrentlyLoggedUser.Text = GlobalUser.CurrentUser.Username;
+        }
+
+        private string GetDateWithSuffix(DateTime date)
+        {
+            int day = date.Day;
+            string suffix;
+            if (day % 100 >= 11 && day % 100 <= 13)
+            {
+                suffix = "th";
+            }
+            else
+            {
+                switch (day % 10)
+                {
+                    case 1: suffix = "st"; break;
+                    case 2: suffix = "nd"; break;
+                    case 3: suffix = "rd"; break;
+                    default: suffix = "th"; break;
+                }
+            }
+
+            return $"{date:MMMM d}{suffix}, {date:yyyy}";
         }
 
         private void Calendar_Click(object sender, EventArgs e)
@@ -50,16 +77,18 @@ namespace HouseChoresManagement
             listViewPeoplesChores.Visible = true;
             label1.Visible = false;
 
-            /*foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, AnnouncementTypes.Responsibility))
-            {
-                if (ann.AssignedUser != GlobalUser.CurrentUser)
-                {
-                    ListViewItem row = new ListViewItem($"{ann.AssignedUser.Username}");
-                    row.SubItems.Add($"{ann.AnnouncementDescription}");
+            List<Announcement> responsibilities = new();
+            List<string> ownersOfResponsibilities = new();
+            (responsibilities, ownersOfResponsibilities) = AnnouncementService.GetResponsibilities(GlobalUser.CurrentUser.UserId, formattedDate);
 
-                    listViewPeoplesChores.Items.Add(row);
-                }
+            for (int i = 0; i < responsibilities.Count; i++)
+            {
+                ListViewItem row = new ListViewItem($"{ownersOfResponsibilities[i]}");
+                row.SubItems.Add($"{responsibilities[i].Description}");
+
+                listViewPeoplesChores.Items.Add(row);
             }
+
             if (listViewPeoplesChores.Items.Count == 0)
             { 
                 listViewPeoplesChores.Visible = false;
@@ -67,48 +96,59 @@ namespace HouseChoresManagement
             }
 
             // personal chores
-            List<AnnouncementTypes> personalResponsibilities = new List<AnnouncementTypes> { AnnouncementTypes.Responsibility, AnnouncementTypes.Groceries };
+            //List<AnnouncementTypes> personalResponsibilities = new List<AnnouncementTypes> { AnnouncementTypes.Responsibility, AnnouncementTypes.Groceries };
+           
+            List<Announcement> personalResponsibilities = AnnouncementService.GetPersonalResponsibilities(GlobalUser.CurrentUser.UserId, formattedDate);
             
-            foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, personalResponsibilities))
+            foreach (Announcement announcement in personalResponsibilities)
             {
-                if (ann.AssignedUser == GlobalUser.CurrentUser && !annsManager.CompletedPersonalChores.Contains(ann))
-                {
-                    checkedListBox1.Items.Add(ann.AnnouncementDescription);
-                }
+                checkedListBox1.Items.Add($"{announcement.Description} {announcement.AnnouncementId}");
             }
 
             // other announcements
-            List<AnnouncementTypes> otherAnns = new List<AnnouncementTypes> { AnnouncementTypes.Emergency, AnnouncementTypes.Announcement, AnnouncementTypes.Event };
-            
-            foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, otherAnns))
-            {
-                ListViewItem row = new ListViewItem($"{ann.GetType().ToString()}");
-                row.SubItems.Add($"{ann.AnnouncementDescription}");
+            AnnouncementService.GetAnnouncements();
+            List<Announcement> sortedAnnouncements = AnnouncementService.announcements.OrderByDescending(announcement => announcement.Type == 4).ToList();
 
-                listViewAnnouncements.Items.Add(row);
-            }*/
+
+            foreach (Announcement announcement in sortedAnnouncements)
+            {
+                if (announcement.Type != 0 && announcement.Type != 3)
+                {
+                    if (Enum.TryParse(announcement.Type.ToString(), out AnnouncementTypes type))
+                    {
+                        ListViewItem row = new ListViewItem($"{type}");
+                        row.SubItems.Add($"{announcement.Description}");
+
+                        listViewAnnouncements.Items.Add(row);
+                    }
+                }
+            }
         }
 
         private void checkedListBox1_ItemCheck(object sender, ItemCheckEventArgs e)
         {
-            /*if (e.NewValue == CheckState.Checked)
-            {
-                if (checkedListBox1.CheckedItems.Count + 1 == checkedListBox1.Items.Count)
-                {
-                    List<AnnouncementTypes> personalResponsibilities = new List<AnnouncementTypes> { AnnouncementTypes.Responsibility, AnnouncementTypes.Groceries };
-                    foreach (Announcement ann in annsManager.GetAnns(DateTime.Now.Date, personalResponsibilities))
-                    {
-                        if (ann.AssignedUser == GlobalUser.CurrentUser && ann.AnnouncementDate == DateTime.Now.Date)
-                        {
-                            annsManager.CompletedPersonalChores.Add(ann);
-                        }
-                    }
+            List<int> completedResponibilitiesIds = new();
 
-                    label1.Visible = true;
-                    checkedListBox1.Visible = false;
+            int totalItems = checkedListBox1.Items.Count;
+            int checkedCount = checkedListBox1.CheckedItems.Count + (e.NewValue == CheckState.Checked ? 1 : -1);
+
+            if (checkedCount == totalItems)
+            {
+                label1.Visible = true;
+                checkedListBox1.Visible = false;
+
+                foreach (object item in checkedListBox1.Items)
+                {
+                    string announcementId = item.ToString()[(item.ToString().LastIndexOf(' ') + 1)..];
+                    if (int.TryParse(announcementId, out int id))
+                    {
+                        completedResponibilitiesIds.Add(id);
+                        AnnouncementService.CompleteResponsibility(id);
+                    }
                 }
-            }*/
+            }
         }
+
     }
 }       
         

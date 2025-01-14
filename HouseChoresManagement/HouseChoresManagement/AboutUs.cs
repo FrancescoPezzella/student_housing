@@ -3,6 +3,7 @@ namespace HouseChoresManagement
 {
     public partial class AboutUs : Form
     {
+
         public AboutUs()
         {
             InitializeComponent();

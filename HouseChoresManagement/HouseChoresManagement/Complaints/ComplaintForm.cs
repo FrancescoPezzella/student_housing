@@ -11,7 +11,7 @@ namespace HouseChoresManagement
         public ComplaintForm()
         {
             InitializeComponent();
-            serializationComplaint = new SerializationComplaint();
+            //serializationComplaint = new SerializationComplaint();
         }
 
         int clickCount = 0;

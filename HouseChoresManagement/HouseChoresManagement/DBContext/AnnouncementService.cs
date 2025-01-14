@@ -31,7 +31,7 @@ namespace HouseChoresManagement.DBContext
 
             conn.Open();
 
-            int result = cmd.ExecuteNonQuery();
+            cmd.ExecuteNonQuery();
 
             conn.Close();
         }
@@ -69,7 +69,78 @@ namespace HouseChoresManagement.DBContext
 
             conn.Open();
 
-            int result = cmd.ExecuteNonQuery();
+            cmd.ExecuteNonQuery();
+
+            conn.Close();
+        }
+
+        public static List<Announcement> GetPersonalResponsibilities(int UserId, string date)
+        {
+            List<Announcement> personalResponsibilities = new();
+
+            string sql = "SELECT AnnouncementId, [Type], [Description], [Date], UserId FROM Announcement WHERE UserId = @userId AND [Date] = @date AND ([Type] = 0 OR [Type] = 3) AND IsCompleted = 0";
+
+            using SqlCommand cmd = new SqlCommand(sql, conn);
+
+            cmd.Parameters.AddWithValue("@userId", UserId);
+            cmd.Parameters.AddWithValue("@date", date);
+
+            conn.Open();
+
+            using SqlDataReader reader = cmd.ExecuteReader();
+
+            while (reader.Read())
+            {
+                if (int.TryParse(reader["AnnouncementId"].ToString(), out int announcementId) && int.TryParse(reader["Type"].ToString(), out int type) && int.TryParse(reader["UserId"].ToString(), out int userId))
+                {
+                    personalResponsibilities.Add(new Announcement(announcementId, type, reader["Description"].ToString(), reader["Date"].ToString(), userId));
+                }
+            }
+            conn.Close();
+
+            return personalResponsibilities;
+        }
+
+        public static (List<Announcement>, List<string>) GetResponsibilities(int UserId, string date)
+        {
+            List<Announcement> responsibilities = new();
+            List<string> ownersOfResponsibilities = new();
+
+            string sql = "SELECT AnnouncementId, [Type], [Description], [Date], Announcement.UserId, Username FROM Announcement INNER JOIN [User] ON Announcement.UserId = [User].UserId WHERE Announcement.UserId != @userId AND [Date] = @date AND ([Type] = 0 OR [Type] = 3) AND IsCompleted = 0";
+
+            using SqlCommand cmd = new SqlCommand(sql, conn);
+
+            cmd.Parameters.AddWithValue("@userId", UserId);
+            cmd.Parameters.AddWithValue("@date", date);
+
+            conn.Open();
+
+            using SqlDataReader reader = cmd.ExecuteReader();
+
+            while (reader.Read())
+            {
+                if (int.TryParse(reader["AnnouncementId"].ToString(), out int announcementId) && int.TryParse(reader["Type"].ToString(), out int type) && int.TryParse(reader["UserId"].ToString(), out int userId))
+                {
+                    responsibilities.Add(new Announcement(announcementId, type, reader["Description"].ToString(), reader["Date"].ToString(), userId));
+                    ownersOfResponsibilities.Add(reader["Username"].ToString());
+                }
+            }
+            conn.Close();
+
+            return (responsibilities, ownersOfResponsibilities);
+        }
+
+        public static void CompleteResponsibility(int announcementId)
+        {
+            string sql = "UPDATE Announcement SET IsCompleted = 1 WHERE AnnouncementId = @announcementId;";
+
+            using SqlCommand cmd = new SqlCommand(sql, conn);
+
+            cmd.Parameters.AddWithValue("@announcementId", announcementId);
+
+            conn.Open();
+
+            cmd.ExecuteNonQuery();
 
             conn.Close();
         }

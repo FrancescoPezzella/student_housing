@@ -59,3 +59,10 @@ LEFT JOIN
     [User] 
 ON 
     Complaint.UserId = [User].UserId;
+
+ALTER TABLE Announcement
+ADD IsCompleted BIT NOT NULL DEFAULT 0;
+
+SELECT AnnouncementId, [Type], [Description], [Date], UserId 
+FROM Announcement 
+WHERE UserId = 1 AND [Date] =  AND ([Type] = 0 OR [Type] = 3) AND IsCompleted = 0

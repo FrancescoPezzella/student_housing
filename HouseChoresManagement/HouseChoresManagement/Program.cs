@@ -1,3 +1,5 @@
+using System.Runtime.CompilerServices;
+
 namespace HouseChoresManagement
 {
     internal static class Program
