@@ -7,11 +7,13 @@ namespace HouseChoresManagement
     public partial class ComplaintForm : Form
     {
         private SerializationComplaint serializationComplaint;
+        private Dashboard dashboardMagic;
 
-        public ComplaintForm()
+        public ComplaintForm(Dashboard dashboard)
         {
             InitializeComponent();
             //serializationComplaint = new SerializationComplaint();
+            dashboardMagic = dashboard;
         }
 
         int clickCount = 0;
@@ -34,8 +36,7 @@ namespace HouseChoresManagement
         private void btnNo_Click(object sender, EventArgs e)
         {
             this.Close();
-            Dashboard dashboardPage = new Dashboard();
-            dashboardPage.Show();
+            dashboardMagic.Show();
         }
 
         private void btnCheckComplaints_Click(object sender, EventArgs e)
