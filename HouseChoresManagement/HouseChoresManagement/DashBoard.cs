@@ -137,7 +137,7 @@ namespace HouseChoresManagement
 
             if (checkedCount == totalItems)
             {
-                allDoneLabel.Visible = true;
+                
                 checkedListBox1.Visible = false;
 
                 for (int i = 0; i <= checkedListBox1.CheckedItems.Count; i ++)
@@ -145,7 +145,7 @@ namespace HouseChoresManagement
                     AnnouncementService.CompleteResponsibility(personalResponsibilityIds[i]);
                 }
 
-                label1.Visible = true;
+                allDoneLabel.Visible = true;
             }
         }
     }

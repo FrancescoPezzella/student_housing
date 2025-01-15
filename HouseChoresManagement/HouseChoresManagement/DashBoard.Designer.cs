@@ -369,12 +369,12 @@
             // announcementListView
             // 
             announcementListView.Text = "Announcement";
-            announcementListView.Width = 1200;
+            announcementListView.Width = 600;
             // 
             // columnHeader1
             // 
             columnHeader1.Text = "Date";
-            columnHeader1.Width = 400;
+            columnHeader1.Width = 300;
             // 
             // pnlAnnouncementsTitle
             // 
@@ -405,7 +405,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(46, 51, 73);
-            ClientSize = new Size(1195, 573);
+            ClientSize = new Size(1382, 573);
             Controls.Add(pnlAnnouncements);
             Controls.Add(pnpPersonalChores);
             Controls.Add(pnlPeoplesChores);
