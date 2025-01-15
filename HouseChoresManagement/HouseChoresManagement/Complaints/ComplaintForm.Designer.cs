@@ -47,23 +47,24 @@
             // btnNo
             // 
             btnNo.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            btnNo.BackColor = Color.Red;
+            btnNo.BackColor = Color.FromArgb(192, 192, 255);
             btnNo.Font = new Font("Segoe UI", 20F);
-            btnNo.Location = new Point(283, 302);
+            btnNo.Location = new Point(394, 178);
             btnNo.Name = "btnNo";
             btnNo.Size = new Size(306, 148);
             btnNo.TabIndex = 0;
-            btnNo.Text = "No, I would rather not (good choice)";
+            btnNo.Text = "No";
             btnNo.UseVisualStyleBackColor = false;
             btnNo.Click += btnNo_Click;
             // 
             // label1
             // 
+            label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Semibold", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = SystemColors.ButtonFace;
-            label1.Location = new Point(34, 43);
+            label1.Location = new Point(94, 43);
             label1.Name = "label1";
-            label1.Size = new Size(795, 86);
+            label1.Size = new Size(661, 38);
             label1.TabIndex = 1;
             label1.Text = "Would you like to make an anonymous complaint?";
             label1.TextAlign = ContentAlignment.MiddleCenter;
@@ -71,10 +72,11 @@
             // btnYes
             // 
             btnYes.BackColor = Color.FromArgb(46, 51, 73);
+            btnYes.FlatStyle = FlatStyle.Flat;
             btnYes.Font = new Font("Segoe UI", 6F);
-            btnYes.Location = new Point(423, 219);
+            btnYes.Location = new Point(266, 214);
             btnYes.Name = "btnYes";
-            btnYes.Size = new Size(38, 24);
+            btnYes.Size = new Size(61, 33);
             btnYes.TabIndex = 2;
             btnYes.Text = "Yes";
             btnYes.UseVisualStyleBackColor = false;
@@ -93,9 +95,12 @@
             // tabPage1
             // 
             tabPage1.BackColor = Color.FromArgb(46, 51, 73);
+            tabPage1.BackgroundImage = Properties.Resources._5570834;
+            tabPage1.BackgroundImageLayout = ImageLayout.Stretch;
             tabPage1.Controls.Add(label1);
             tabPage1.Controls.Add(btnNo);
             tabPage1.Controls.Add(btnYes);
+            tabPage1.ForeColor = Color.Black;
             tabPage1.Location = new Point(4, 29);
             tabPage1.Name = "tabPage1";
             tabPage1.Padding = new Padding(3);
@@ -106,6 +111,8 @@
             // tabPage2
             // 
             tabPage2.BackColor = Color.FromArgb(46, 51, 73);
+            tabPage2.BackgroundImage = Properties.Resources._5570834;
+            tabPage2.BackgroundImageLayout = ImageLayout.Stretch;
             tabPage2.Controls.Add(listComplaints);
             tabPage2.Controls.Add(btnCheckComplaints);
             tabPage2.Location = new Point(4, 29);
@@ -156,6 +163,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(46, 51, 73);
+            BackgroundImage = Properties.Resources._5570834;
             ClientSize = new Size(860, 514);
             Controls.Add(tabControl1);
             Name = "ComplaintForm";
@@ -163,6 +171,7 @@
             FormClosing += ComplaintForm_FormClosing;
             tabControl1.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
+            tabPage1.PerformLayout();
             tabPage2.ResumeLayout(false);
             ResumeLayout(false);
         }
