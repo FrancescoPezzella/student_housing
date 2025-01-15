@@ -17,15 +17,17 @@ namespace HouseChoresManagement
 
         private void btnSubmit_Click(object sender, EventArgs e)
         {
-            string complainerName = "";
+            string complainerName; 
+            complainerName = txbComplainerName.Text;
 
-            if (txbComplainerName.Text == GlobalUser.CurrentUser.Username)
+            if (string.IsNullOrEmpty(complainerName))
             {
-                complainerName = txbComplainerName.Text;
+                complainerName = "";
             }
-            else
+            else if (txbComplainerName.Text != GlobalUser.CurrentUser.Username)
             {
-                MessageBox.Show("Wrong username. Please input your real username");
+                MessageBox.Show("This is not your username.");
+                return;
             }
 
             int complainerId = GlobalUser.CurrentUser.UserId;
