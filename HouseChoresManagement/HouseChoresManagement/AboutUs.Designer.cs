@@ -108,6 +108,7 @@
             Controls.Add(btReturnToDashboard);
             Name = "AboutUs";
             Text = "AboutUs";
+            FormClosing += AboutUs_FormClosing;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);

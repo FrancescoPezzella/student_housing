@@ -21,11 +21,18 @@ namespace HouseChoresManagement
         {
             var originalColor = this.BackColor;
 
-            this.BackColor = Color.FromArgb(255, 0, 0); 
-    
+            this.BackColor = Color.FromArgb(255, 0, 0);
+
             MessageBox.Show("YOU MAY NOT COMPLAIN ABOUT US!");
 
             this.BackColor = Color.FromArgb(46, 51, 73);
+        }
+
+        private void AboutUs_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            this.Hide();
+            Dashboard dashboard = new Dashboard();
+            dashboard.ShowDialog();
         }
     }
 }
