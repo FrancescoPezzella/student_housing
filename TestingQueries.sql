@@ -40,6 +40,8 @@ SELECT * FROM Complaint
 
 SELECT * FROM Announcement
 
+UPDATE Announcement SET IsCompleted = 0 WHERE AnnouncementId = 24
+
 SELECT ComplaintId, Complaint, AccusedName, Username,Complaint.UserId
 FROM Complaint 
 INNER JOIN [User] 
