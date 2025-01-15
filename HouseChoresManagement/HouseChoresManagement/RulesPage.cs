@@ -5,12 +5,14 @@ namespace HouseChoresManagement
     public partial class RulesPage : Form
     {
         private RulesManager rulesManager = new RulesManager();
+        private Dashboard dashboardMagic;
         private int ruleId = 0;
 
-        public RulesPage()
+        public RulesPage(Dashboard dashboard)
         {
             InitializeComponent();
             UpdateRules();
+            dashboardMagic = dashboard;
 
             rtbNewRule.Visible = false;
             lblNewRule.Visible = false;
@@ -26,13 +28,6 @@ namespace HouseChoresManagement
                 ruleId++;
                 listBox1.Items.Add($"Rule {ruleId} : {rule}");
             }
-        }
-
-        private void btReturnToDashboard_Click(object sender, EventArgs e)
-        {
-            this.Close();
-            Dashboard dashBoard = new Dashboard();
-            dashBoard.Show();
         }
 
         private void listBox1_DoubleClick(object sender, EventArgs e)
@@ -70,16 +65,25 @@ namespace HouseChoresManagement
 
         private void btnConfirmRule_Click(object sender, EventArgs e)
         {
-            string rule = rtbNewRule.Text;
-            rulesManager.AddRule(rule);
-            ruleId = 0;
-            UpdateRules();
+            if (rtbNewRule.Text != "") 
+            {
+                string rule = rtbNewRule.Text;
 
-            rtbNewRule.Clear();
-            btnNewRule.Visible = true;
-            rtbNewRule.Visible = false;
-            lblNewRule.Visible = false;
-            btnConfirmRule.Visible = false;
+                rulesManager.AddRule(rule);
+                ruleId = 0;
+                UpdateRules();
+
+                rtbNewRule.Clear();
+                btnNewRule.Visible = true;
+                rtbNewRule.Visible = false;
+                lblNewRule.Visible = false;
+                btnConfirmRule.Visible = false;
+            }
+            else
+            {
+                MessageBox.Show("Enter the rule first.");
+            }
+            
         }
 
         private void RulesPage_FormClosing(object sender, FormClosingEventArgs e)

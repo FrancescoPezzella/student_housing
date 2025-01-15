@@ -11,8 +11,9 @@
         int current_month;
         int current_day;
         private Dictionary<DateTime, List<string>> appointments;
+        private Dashboard dashboardMagic;
 
-        public CalendarForm()
+        public CalendarForm(Dashboard dashboard)
         {
             InitializeComponent();
             this.Width = 775;
@@ -24,6 +25,7 @@
             this.FormClosing += CalendarForm_FormClosing;
             InitializeUI();
             PopulateCalendar(current_year, current_month);
+            dashboardMagic = dashboard;
         }
 
         private void InitializeUI()

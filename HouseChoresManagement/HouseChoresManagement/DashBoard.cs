@@ -1,5 +1,4 @@
 using HouseChoresManagement.DBContext;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace HouseChoresManagement
 {
@@ -24,6 +23,7 @@ namespace HouseChoresManagement
             string suffix;
             if (day % 100 >= 11 && day % 100 <= 13)
             {
+
                 suffix = "th";
             }
             else
@@ -42,30 +42,28 @@ namespace HouseChoresManagement
 
         private void Calendar_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            CalendarForm calendarPage = new CalendarForm();
-            calendarPage.ShowDialog();
+            OpenForm(new CalendarForm(this));
         }
 
         private void Rules_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            RulesPage rulesPage = new RulesPage();
-            rulesPage.ShowDialog();
+            OpenForm(new RulesPage(this));
         }
 
-        private void aboutUs_Click(object sender, EventArgs e)
+        private void AboutUs_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            AboutUs aboutUsPage = new AboutUs();
-            aboutUsPage.ShowDialog();
+            OpenForm(new AboutUs(this));
         }
 
-        private void btnComplaint_Click(object sender, EventArgs e)
+        private void Complaint_Click(object sender, EventArgs e)
+        {
+            OpenForm(new ComplaintForm(this));
+        }
+
+        private void OpenForm(Form form)
         {
             this.Hide();
-            ComplaintForm complaintForm = new ComplaintForm();
-            complaintForm.ShowDialog();
+            form.Show();
         }
 
         public void UpdateChoresUI()
@@ -76,7 +74,7 @@ namespace HouseChoresManagement
 
             // people's chores
             listViewPeoplesChores.Visible = true;
-            label1.Visible = false;
+            allDoneLabel.Visible = false;
 
             List<Announcement> responsibilities = new();
             List<string> ownersOfResponsibilities = new();
@@ -91,20 +89,23 @@ namespace HouseChoresManagement
             }
 
             if (listViewPeoplesChores.Items.Count == 0)
-            { 
+            {
                 listViewPeoplesChores.Visible = false;
-                label1.Visible = true;
             }
 
             // personal chores
             //List<AnnouncementTypes> personalResponsibilities = new List<AnnouncementTypes> { AnnouncementTypes.Responsibility, AnnouncementTypes.Groceries };
-           
+
             List<Announcement> personalResponsibilities = AnnouncementService.GetPersonalResponsibilities(GlobalUser.CurrentUser.UserId, formattedDate);
-            
+
             foreach (Announcement announcement in personalResponsibilities)
             {
                 checkedListBox1.Items.Add($"{announcement.Description}");
                 personalResponsibilityIds.Add(announcement.AnnouncementId);
+            }
+            if (checkedListBox1.Items.Count == 0)
+            {
+                allDoneLabel.Visible = true;
             }
 
             // other announcements
@@ -120,6 +121,7 @@ namespace HouseChoresManagement
                     {
                         ListViewItem row = new ListViewItem($"{type}");
                         row.SubItems.Add($"{announcement.Description}");
+                        row.SubItems.Add($"{announcement.Date}");
 
                         listViewAnnouncements.Items.Add(row);
                     }
@@ -135,7 +137,7 @@ namespace HouseChoresManagement
 
             if (checkedCount == totalItems)
             {
-                
+                allDoneLabel.Visible = true;
                 checkedListBox1.Visible = false;
 
                 for (int i = 0; i <= checkedListBox1.CheckedItems.Count; i ++)
@@ -146,8 +148,6 @@ namespace HouseChoresManagement
                 label1.Visible = true;
             }
         }
-
     }
-}       
-        
-        
+}
+
