@@ -3,17 +3,18 @@ namespace HouseChoresManagement
 {
     public partial class AboutUs : Form
     {
+        private Dashboard dashboardMagic;
 
-        public AboutUs()
+        public AboutUs(Dashboard dashboard)
         {
             InitializeComponent();
+            dashboardMagic = dashboard;
         }
 
         private void btReturnToDashboard_Click(object sender, EventArgs e)
         {
             this.Close();
-            Dashboard dashBoard = new Dashboard();
-            dashBoard.Show();
+            dashboardMagic.Show();
         }
 
         private void btComplain_Click(object sender, EventArgs e)

@@ -109,7 +109,7 @@
             btnComplaint.TabIndex = 7;
             btnComplaint.Text = "Make a Complaint";
             btnComplaint.UseVisualStyleBackColor = true;
-            btnComplaint.Click += btnComplaint_Click;
+            btnComplaint.Click += Complaint_Click;
             // 
             // pnlButtons
             // 
@@ -133,7 +133,7 @@
             aboutUs.TabIndex = 5;
             aboutUs.Text = "About us";
             aboutUs.UseVisualStyleBackColor = true;
-            aboutUs.Click += aboutUs_Click;
+            aboutUs.Click += AboutUs_Click;
             // 
             // panel1
             // 

@@ -98,6 +98,7 @@ namespace HouseChoresManagement
             }
 
         }
+        /*
         private void CurrentAnnouncementForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             this.Hide();
@@ -109,6 +110,6 @@ namespace HouseChoresManagement
         private void CurrentAnnouncements_Load(object sender, EventArgs e)
         {
 
-        }
+        }*/
     }
 }

@@ -41,30 +41,28 @@ namespace HouseChoresManagement
 
         private void Calendar_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            CalendarForm calendarPage = new CalendarForm();
-            calendarPage.ShowDialog();
+            OpenForm(new CalendarForm(this));
         }
 
         private void Rules_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            RulesPage rulesPage = new RulesPage();
-            rulesPage.ShowDialog();
+            OpenForm(new RulesPage(this));
         }
 
-        private void aboutUs_Click(object sender, EventArgs e)
+        private void AboutUs_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            AboutUs aboutUsPage = new AboutUs();
-            aboutUsPage.ShowDialog();
+            OpenForm(new AboutUs(this));
         }
 
-        private void btnComplaint_Click(object sender, EventArgs e)
+        private void Complaint_Click(object sender, EventArgs e)
+        {
+            OpenForm(new ComplaintForm(this));
+        }
+
+        private void OpenForm(Form form)
         {
             this.Hide();
-            ComplaintForm complaintForm = new ComplaintForm();
-            complaintForm.ShowDialog();
+            form.Show();
         }
 
         public void UpdateChoresUI()

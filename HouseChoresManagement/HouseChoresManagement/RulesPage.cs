@@ -5,12 +5,14 @@ namespace HouseChoresManagement
     public partial class RulesPage : Form
     {
         private RulesManager rulesManager = new RulesManager();
+        private Dashboard dashboardMagic;
         private int ruleId = 0;
 
-        public RulesPage()
+        public RulesPage(Dashboard dashboard)
         {
             InitializeComponent();
             UpdateRules();
+            dashboardMagic = dashboard;
 
             rtbNewRule.Visible = false;
             lblNewRule.Visible = false;
@@ -26,13 +28,6 @@ namespace HouseChoresManagement
                 ruleId++;
                 listBox1.Items.Add($"Rule {ruleId} : {rule}");
             }
-        }
-
-        private void btReturnToDashboard_Click(object sender, EventArgs e)
-        {
-            this.Close();
-            Dashboard dashBoard = new Dashboard();
-            dashBoard.Show();
         }
 
         private void listBox1_DoubleClick(object sender, EventArgs e)
