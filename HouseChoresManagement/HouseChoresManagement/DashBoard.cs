@@ -1,5 +1,4 @@
 using HouseChoresManagement.DBContext;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace HouseChoresManagement
 {
@@ -74,7 +73,7 @@ namespace HouseChoresManagement
 
             // people's chores
             listViewPeoplesChores.Visible = true;
-            label1.Visible = false;
+            allDoneLabel.Visible = false;
 
             List<Announcement> responsibilities = new();
             List<string> ownersOfResponsibilities = new();
@@ -89,19 +88,22 @@ namespace HouseChoresManagement
             }
 
             if (listViewPeoplesChores.Items.Count == 0)
-            { 
+            {
                 listViewPeoplesChores.Visible = false;
-                label1.Visible = true;
             }
 
             // personal chores
             //List<AnnouncementTypes> personalResponsibilities = new List<AnnouncementTypes> { AnnouncementTypes.Responsibility, AnnouncementTypes.Groceries };
-           
+
             List<Announcement> personalResponsibilities = AnnouncementService.GetPersonalResponsibilities(GlobalUser.CurrentUser.UserId, formattedDate);
-            
+
             foreach (Announcement announcement in personalResponsibilities)
             {
                 checkedListBox1.Items.Add($"{announcement.Description} {announcement.AnnouncementId}");
+            }
+            if (checkedListBox1.Items.Count == 0)
+            {
+                allDoneLabel.Visible = true;
             }
 
             // other announcements
@@ -134,7 +136,7 @@ namespace HouseChoresManagement
 
             if (checkedCount == totalItems)
             {
-                label1.Visible = true;
+                allDoneLabel.Visible = true;
                 checkedListBox1.Visible = false;
 
                 foreach (object item in checkedListBox1.Items)
@@ -149,6 +151,5 @@ namespace HouseChoresManagement
             }
         }
     }
-}       
-        
-        
+}
+
