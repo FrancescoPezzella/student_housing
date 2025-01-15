@@ -7,6 +7,7 @@ namespace HouseChoresManagement
         //private AnnouncementsManager annsManager = AnnouncementsManager.Instance;
         private DateTime date = DateTime.Now.Date;
         private string formattedDate;//check if this has a value
+        private List<int> personalResponsibilityIds = new();
 
         public Dashboard()
         {
@@ -99,7 +100,8 @@ namespace HouseChoresManagement
 
             foreach (Announcement announcement in personalResponsibilities)
             {
-                checkedListBox1.Items.Add($"{announcement.Description} {announcement.AnnouncementId}");
+                checkedListBox1.Items.Add($"{announcement.Description}");
+                personalResponsibilityIds.Add(announcement.AnnouncementId);
             }
             if (checkedListBox1.Items.Count == 0)
             {
@@ -129,25 +131,21 @@ namespace HouseChoresManagement
 
         private void checkedListBox1_ItemCheck(object sender, ItemCheckEventArgs e)
         {
-            List<int> completedResponibilitiesIds = new();
 
             int totalItems = checkedListBox1.Items.Count;
             int checkedCount = checkedListBox1.CheckedItems.Count + (e.NewValue == CheckState.Checked ? 1 : -1);
 
             if (checkedCount == totalItems)
             {
-                allDoneLabel.Visible = true;
+                
                 checkedListBox1.Visible = false;
 
-                foreach (object item in checkedListBox1.Items)
+                for (int i = 0; i <= checkedListBox1.CheckedItems.Count; i ++)
                 {
-                    string announcementId = item.ToString()[(item.ToString().LastIndexOf(' ') + 1)..];
-                    if (int.TryParse(announcementId, out int id))
-                    {
-                        completedResponibilitiesIds.Add(id);
-                        AnnouncementService.CompleteResponsibility(id);
-                    }
+                    AnnouncementService.CompleteResponsibility(personalResponsibilityIds[i]);
                 }
+
+                allDoneLabel.Visible = true;
             }
         }
     }
