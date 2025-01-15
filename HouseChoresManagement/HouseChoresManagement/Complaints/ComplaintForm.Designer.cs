@@ -160,6 +160,7 @@
             Controls.Add(tabControl1);
             Name = "ComplaintForm";
             Text = "ComplaintForm";
+            FormClosing += ComplaintForm_FormClosing;
             tabControl1.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
             tabPage2.ResumeLayout(false);

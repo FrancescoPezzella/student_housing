@@ -91,6 +91,8 @@ namespace HouseChoresManagement
             this.Hide();
             Dashboard dashboard = new Dashboard();
             dashboard.ShowDialog();
+            /*this.Close();
+            dashboardMagic.Show();*/
         }
     }
 }

@@ -28,8 +28,8 @@ namespace HouseChoresManagement
             else if (clickCount == 4) { btnYes.Location = new Point(423, 219); }
             else
             {*/
-                WriteComplaintForm writeComplaintForn = new WriteComplaintForm();
-                writeComplaintForn.Show();
+            WriteComplaintForm writeComplaintForn = new WriteComplaintForm();
+            writeComplaintForn.Show();
             //}
         }
 
@@ -63,6 +63,13 @@ namespace HouseChoresManagement
             }
             catch (Exception ex)
             { MessageBox.Show("Unsuccessful attempt of adding Complaints to List."); }
+        }
+
+        private void ComplaintForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            this.Hide();
+            Dashboard dashboard = new Dashboard();
+            dashboard.ShowDialog();
         }
     }
 }
