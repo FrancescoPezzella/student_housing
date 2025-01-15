@@ -23,6 +23,7 @@ namespace HouseChoresManagement
             string suffix;
             if (day % 100 >= 11 && day % 100 <= 13)
             {
+
                 suffix = "th";
             }
             else
@@ -118,6 +119,7 @@ namespace HouseChoresManagement
                     {
                         ListViewItem row = new ListViewItem($"{type}");
                         row.SubItems.Add($"{announcement.Description}");
+                        row.SubItems.Add($"{announcement.Date}");
 
                         listViewAnnouncements.Items.Add(row);
                     }
@@ -148,7 +150,6 @@ namespace HouseChoresManagement
                 }
             }
         }
-
     }
 }       
         

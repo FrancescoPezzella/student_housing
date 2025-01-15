@@ -70,16 +70,25 @@ namespace HouseChoresManagement
 
         private void btnConfirmRule_Click(object sender, EventArgs e)
         {
-            string rule = rtbNewRule.Text;
-            rulesManager.AddRule(rule);
-            ruleId = 0;
-            UpdateRules();
+            if (rtbNewRule.Text != "") 
+            {
+                string rule = rtbNewRule.Text;
 
-            rtbNewRule.Clear();
-            btnNewRule.Visible = true;
-            rtbNewRule.Visible = false;
-            lblNewRule.Visible = false;
-            btnConfirmRule.Visible = false;
+                rulesManager.AddRule(rule);
+                ruleId = 0;
+                UpdateRules();
+
+                rtbNewRule.Clear();
+                btnNewRule.Visible = true;
+                rtbNewRule.Visible = false;
+                lblNewRule.Visible = false;
+                btnConfirmRule.Visible = false;
+            }
+            else
+            {
+                MessageBox.Show("Enter the rule first.");
+            }
+            
         }
 
         private void RulesPage_FormClosing(object sender, FormClosingEventArgs e)
