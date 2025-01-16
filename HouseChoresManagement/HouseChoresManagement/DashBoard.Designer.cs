@@ -53,8 +53,9 @@
             pnlAnnouncements = new Panel();
             listViewAnnouncements = new ListView();
             statusAnnouncementListView = new ColumnHeader();
-            announcementListView = new ColumnHeader();
             columnHeader1 = new ColumnHeader();
+            announcementListView = new ColumnHeader();
+            columnHeader2 = new ColumnHeader();
             pnlAnnouncementsTitle = new Panel();
             lblAnnouncements = new Label();
             navbar.SuspendLayout();
@@ -348,7 +349,7 @@
             // listViewAnnouncements
             // 
             listViewAnnouncements.BackColor = Color.FromArgb(46, 51, 73);
-            listViewAnnouncements.Columns.AddRange(new ColumnHeader[] { statusAnnouncementListView, announcementListView, columnHeader1 });
+            listViewAnnouncements.Columns.AddRange(new ColumnHeader[] { statusAnnouncementListView, columnHeader1, announcementListView, columnHeader2 });
             listViewAnnouncements.Dock = DockStyle.Fill;
             listViewAnnouncements.ForeColor = Color.White;
             listViewAnnouncements.FullRowSelect = true;
@@ -360,21 +361,29 @@
             listViewAnnouncements.TabIndex = 1;
             listViewAnnouncements.UseCompatibleStateImageBehavior = false;
             listViewAnnouncements.View = View.Details;
+            listViewAnnouncements.SelectedIndexChanged += listViewAnnouncements_SelectedIndexChanged;
             // 
             // statusAnnouncementListView
             // 
             statusAnnouncementListView.Text = "Status";
-            statusAnnouncementListView.Width = 300;
-            // 
-            // announcementListView
-            // 
-            announcementListView.Text = "Announcement";
-            announcementListView.Width = 600;
+            statusAnnouncementListView.Width = 150;
             // 
             // columnHeader1
             // 
-            columnHeader1.Text = "Date";
-            columnHeader1.Width = 300;
+            columnHeader1.DisplayIndex = 2;
+            columnHeader1.Text = "Announcement";
+            columnHeader1.Width = 700;
+            // 
+            // announcementListView
+            // 
+            announcementListView.DisplayIndex = 1;
+            announcementListView.Text = "Person";
+            announcementListView.Width = 150;
+            // 
+            // columnHeader2
+            // 
+            columnHeader2.Text = "Date";
+            columnHeader2.Width = 170;
             // 
             // pnlAnnouncementsTitle
             // 
@@ -464,5 +473,6 @@
         private ColumnHeader announcementListView;
         private Label allDoneLabel;
         private ColumnHeader columnHeader1;
+        private ColumnHeader columnHeader2;
     }
 }
