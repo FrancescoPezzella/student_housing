@@ -37,9 +37,9 @@
             // 
             // lbText
             // 
-            lbText.BackColor = Color.FromArgb(192, 255, 192);
+            lbText.BackColor = Color.FromArgb(46, 51, 73);
             lbText.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbText.ForeColor = Color.Black;
+            lbText.ForeColor = Color.White;
             lbText.Location = new Point(66, 163);
             lbText.Name = "lbText";
             lbText.Size = new Size(801, 322);
@@ -50,21 +50,22 @@
             // lbTitle
             // 
             lbTitle.AutoSize = true;
-            lbTitle.BackColor = Color.FromArgb(192, 255, 192);
-            lbTitle.Font = new Font("Segoe UI Semibold", 28.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbTitle.ForeColor = Color.Black;
-            lbTitle.Location = new Point(354, 74);
+            lbTitle.BackColor = Color.FromArgb(46, 51, 73);
+            lbTitle.Font = new Font("Segoe UI Semibold", 25F, FontStyle.Bold);
+            lbTitle.ForeColor = Color.White;
+            lbTitle.Location = new Point(365, 74);
             lbTitle.Name = "lbTitle";
-            lbTitle.Size = new Size(225, 62);
+            lbTitle.Size = new Size(203, 57);
             lbTitle.TabIndex = 2;
             lbTitle.Text = "About Us";
             // 
             // btReturnToDashboard
             // 
-            btReturnToDashboard.BackColor = Color.FromArgb(192, 255, 192);
+            btReturnToDashboard.BackColor = Color.FromArgb(46, 51, 73);
             btReturnToDashboard.FlatAppearance.BorderSize = 0;
+            btReturnToDashboard.FlatStyle = FlatStyle.Popup;
             btReturnToDashboard.Font = new Font("Nirmala UI", 16F, FontStyle.Bold);
-            btReturnToDashboard.ForeColor = Color.Black;
+            btReturnToDashboard.ForeColor = Color.White;
             btReturnToDashboard.Location = new Point(366, 527);
             btReturnToDashboard.Name = "btReturnToDashboard";
             btReturnToDashboard.Size = new Size(186, 50);
@@ -75,11 +76,12 @@
             // 
             // btComplain
             // 
-            btComplain.BackColor = Color.FromArgb(192, 255, 192);
+            btComplain.BackColor = Color.FromArgb(46, 51, 73);
             btComplain.FlatAppearance.BorderSize = 0;
+            btComplain.FlatStyle = FlatStyle.Popup;
             btComplain.Font = new Font("Nirmala UI", 7F, FontStyle.Bold);
-            btComplain.ForeColor = Color.Black;
-            btComplain.Location = new Point(0, 2);
+            btComplain.ForeColor = Color.White;
+            btComplain.Location = new Point(12, 12);
             btComplain.Name = "btComplain";
             btComplain.Size = new Size(131, 50);
             btComplain.TabIndex = 8;
@@ -92,7 +94,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(44, 26, 46);
-            BackgroundImage = Properties.Resources.green_frame;
+            BackgroundImage = Properties.Resources._5570834;
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(933, 589);
             Controls.Add(lbText);
