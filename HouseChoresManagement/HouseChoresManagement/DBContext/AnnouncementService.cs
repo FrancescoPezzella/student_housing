@@ -36,11 +36,12 @@ namespace HouseChoresManagement.DBContext
             conn.Close();
         }
 
-        public static void GetAnnouncements()
+        public static List<string> GetAnnouncements()
         {
             announcements.Clear();
+            List<string> announcementOwners = new();
 
-            string sql = "SELECT AnnouncementId, [Type], [Description], [Date], UserId FROM Announcement";
+            string sql = "SELECT AnnouncementId, [Type], [Description], [Date], Announcement.UserId, Username FROM Announcement INNER JOIN [User] ON Announcement.UserId = [User].UserId ORDER BY CASE WHEN [Type] = 4 THEN 0 ELSE 1 END, [Type] ASC;";
 
             using SqlCommand cmd = new SqlCommand(sql, conn);
 
@@ -53,10 +54,13 @@ namespace HouseChoresManagement.DBContext
                 if (int.TryParse(reader["AnnouncementId"].ToString(), out int announcementId) && int.TryParse(reader["Type"].ToString(), out int type) && int.TryParse(reader["UserId"].ToString(), out int userId))
                 {
                     announcements.Add(new Announcement(announcementId, type, reader["Description"].ToString(), reader["Date"].ToString(), userId));
+                    announcementOwners.Add(reader["Username"].ToString());
                 }
             }
 
             conn.Close();
+
+            return announcementOwners;
         }
 
         public static void DeleteAnnouncement(int announcementId)

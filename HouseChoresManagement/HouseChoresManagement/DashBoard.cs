@@ -6,7 +6,7 @@ namespace HouseChoresManagement
     {
         //private AnnouncementsManager annsManager = AnnouncementsManager.Instance;
         private DateTime date = DateTime.Now.Date;
-        private string formattedDate;//check if this has a value
+        private string formattedDate;
         private List<int> personalResponsibilityIds = new();
 
         public Dashboard()
@@ -85,6 +85,7 @@ namespace HouseChoresManagement
                 ListViewItem row = new ListViewItem($"{ownersOfResponsibilities[i]}");
                 row.SubItems.Add($"{responsibilities[i].Description}");
 
+
                 listViewPeoplesChores.Items.Add(row);
             }
 
@@ -109,19 +110,20 @@ namespace HouseChoresManagement
             }
 
             // other announcements
-            AnnouncementService.GetAnnouncements();
-            List<Announcement> sortedAnnouncements = AnnouncementService.announcements.OrderByDescending(announcement => announcement.Type == 4).ToList();
+            List<string> ownersOfAnnouncements = AnnouncementService.GetAnnouncements();
+            //List<Announcement> sortedAnnouncements = AnnouncementService.announcements.OrderByDescending(announcement => announcement.Type == 4).ToList();
 
 
-            foreach (Announcement announcement in sortedAnnouncements)
+            for (int i = 0; i < AnnouncementService.announcements.Count; i++)
             {
-                if (announcement.Type != 0 && announcement.Type != 3)
+                if (AnnouncementService.announcements[i].Type != 0 && AnnouncementService.announcements[i].Type != 3)
                 {
-                    if (Enum.TryParse(announcement.Type.ToString(), out AnnouncementTypes type))
+                    if (Enum.TryParse(AnnouncementService.announcements[i].Type.ToString(), out AnnouncementTypes type))
                     {
                         ListViewItem row = new ListViewItem($"{type}");
-                        row.SubItems.Add($"{announcement.Description}");
-                        row.SubItems.Add($"{announcement.Date}");
+                        row.SubItems.Add($"{AnnouncementService.announcements[i].Description}");
+                        row.SubItems.Add($"{ownersOfAnnouncements[i]}");
+                        row.SubItems.Add($"{AnnouncementService.announcements[i].Date}");
 
                         listViewAnnouncements.Items.Add(row);
                     }
@@ -137,16 +139,21 @@ namespace HouseChoresManagement
 
             if (checkedCount == totalItems)
             {
-                
+
                 checkedListBox1.Visible = false;
 
-                for (int i = 0; i <= checkedListBox1.CheckedItems.Count; i ++)
+                for (int i = 0; i <= checkedListBox1.CheckedItems.Count; i++)
                 {
                     AnnouncementService.CompleteResponsibility(personalResponsibilityIds[i]);
                 }
 
                 allDoneLabel.Visible = true;
             }
+        }
+
+        private void listViewAnnouncements_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
