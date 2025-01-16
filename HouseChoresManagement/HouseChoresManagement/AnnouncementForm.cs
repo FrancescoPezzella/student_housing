@@ -122,9 +122,16 @@ namespace HouseChoresManagement
 
                 if (result == DialogResult.No)
                 {
-                    cbbAnnouncementTypes.SelectedItem = ""; 
+                    cbbAnnouncementTypes.SelectedItem = "";
                 }
             }
+        }
+
+        private void AnnouncementForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            this.Hide();
+            Dashboard dashboard = new Dashboard();
+            dashboard.ShowDialog();
         }
     }
 }       

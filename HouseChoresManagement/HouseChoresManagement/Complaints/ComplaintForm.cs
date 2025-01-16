@@ -42,7 +42,6 @@ namespace HouseChoresManagement
         private void btnCheckComplaints_Click(object sender, EventArgs e)
         {
             //This is for displaying all Complaints
-
             try
             {
 

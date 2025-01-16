@@ -46,9 +46,11 @@
             groupBox1.Controls.Add(cbbAnnouncementTypes);
             groupBox1.Font = new Font("Segoe UI", 11F);
             groupBox1.ForeColor = Color.White;
-            groupBox1.Location = new Point(39, 36);
+            groupBox1.Location = new Point(24, 22);
+            groupBox1.Margin = new Padding(2, 2, 2, 2);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(891, 569);
+            groupBox1.Padding = new Padding(2, 2, 2, 2);
+            groupBox1.Size = new Size(548, 356);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Create an Annoucement";
@@ -56,9 +58,10 @@
             // btCreateAnnouncement
             // 
             btCreateAnnouncement.ForeColor = Color.Black;
-            btCreateAnnouncement.Location = new Point(299, 476);
+            btCreateAnnouncement.Location = new Point(184, 298);
+            btCreateAnnouncement.Margin = new Padding(2, 2, 2, 2);
             btCreateAnnouncement.Name = "btCreateAnnouncement";
-            btCreateAnnouncement.Size = new Size(550, 46);
+            btCreateAnnouncement.Size = new Size(338, 29);
             btCreateAnnouncement.TabIndex = 4;
             btCreateAnnouncement.Text = "Confirm creation";
             btCreateAnnouncement.UseVisualStyleBackColor = true;
@@ -68,9 +71,10 @@
             // 
             label2.AutoSize = true;
             label2.ForeColor = Color.White;
-            label2.Location = new Point(29, 210);
+            label2.Location = new Point(18, 131);
+            label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(249, 41);
+            label2.Size = new Size(159, 25);
             label2.TabIndex = 3;
             label2.Text = "Enter description:";
             // 
@@ -78,17 +82,19 @@
             // 
             label1.AutoSize = true;
             label1.ForeColor = Color.White;
-            label1.Location = new Point(29, 82);
+            label1.Location = new Point(18, 51);
+            label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(193, 41);
+            label1.Size = new Size(120, 25);
             label1.TabIndex = 2;
             label1.Text = "Choose type:";
             // 
             // rtbDescription
             // 
-            rtbDescription.Location = new Point(299, 210);
+            rtbDescription.Location = new Point(184, 131);
+            rtbDescription.Margin = new Padding(2, 2, 2, 2);
             rtbDescription.Name = "rtbDescription";
-            rtbDescription.Size = new Size(550, 194);
+            rtbDescription.Size = new Size(340, 123);
             rtbDescription.TabIndex = 1;
             rtbDescription.Text = "";
             // 
@@ -96,23 +102,24 @@
             // 
             cbbAnnouncementTypes.FormattingEnabled = true;
             cbbAnnouncementTypes.Items.AddRange(new object[] { "Responsibility", "Event", "Announcement", "Groceries", "Emergency" });
-            cbbAnnouncementTypes.Location = new Point(299, 75);
+            cbbAnnouncementTypes.Location = new Point(184, 47);
+            cbbAnnouncementTypes.Margin = new Padding(2, 2, 2, 2);
             cbbAnnouncementTypes.Name = "cbbAnnouncementTypes";
-            cbbAnnouncementTypes.Size = new Size(550, 48);
+            cbbAnnouncementTypes.Size = new Size(340, 33);
             cbbAnnouncementTypes.TabIndex = 0;
             cbbAnnouncementTypes.SelectedIndexChanged += cbbAnnouncementTypes_SelectedIndexChanged;
             // 
             // AnnouncementForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(46, 51, 73);
-            ClientSize = new Size(968, 640);
+            ClientSize = new Size(596, 400);
             Controls.Add(groupBox1);
             ForeColor = Color.CornflowerBlue;
-            Margin = new Padding(5);
             Name = "AnnouncementForm";
             Text = "Announcement Form";
+            FormClosing += AnnouncementForm_FormClosing;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
