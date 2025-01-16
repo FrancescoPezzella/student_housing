@@ -62,7 +62,6 @@ namespace HouseChoresManagement
 
         private void OpenForm(Form form)
         {
-            this.Hide();
             form.Show();
         }
 

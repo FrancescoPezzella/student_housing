@@ -116,9 +116,6 @@
         private void CalendarForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             this.Hide();
-            this.ShowInTaskbar = false;
-            e.Cancel = true;
-
             Dashboard dashboard = new Dashboard();
             dashboard.ShowDialog();
         }
@@ -203,7 +200,7 @@
                         MessageBoxButtons.YesNoCancel,
                         MessageBoxIcon.Question
                     );
-                    
+
                     if (result == DialogResult.Yes)
                     {
                         AnnouncementForm announcementForm = new AnnouncementForm(selectedDate);
@@ -230,7 +227,5 @@
         {
             // Code to initialize the form on load
         }
-
-
     }
 }
