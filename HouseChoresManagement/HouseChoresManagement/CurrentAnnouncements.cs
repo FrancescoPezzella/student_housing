@@ -98,18 +98,25 @@ namespace HouseChoresManagement
             }
 
         }
-        /*
-        private void CurrentAnnouncementForm_FormClosing(object sender, FormClosingEventArgs e)
+
+        private void CurrentAnnouncements_FormClosing(object sender, FormClosingEventArgs e)
         {
             this.Hide();
-            this.ShowInTaskbar = false;
-            e.Cancel = true;
-            CalendarForm calendar = new CalendarForm();
-            calendar.ShowDialog();
+            Dashboard dashboard = new Dashboard();
+            dashboard.ShowDialog();
         }
-        private void CurrentAnnouncements_Load(object sender, EventArgs e)
-        {
+        /*
+private void CurrentAnnouncementForm_FormClosing(object sender, FormClosingEventArgs e)
+{
+   this.Hide();
+   this.ShowInTaskbar = false;
+   e.Cancel = true;
+   CalendarForm calendar = new CalendarForm();
+   calendar.ShowDialog();
+}
+private void CurrentAnnouncements_Load(object sender, EventArgs e)
+{
 
-        }*/
+}*/
     }
 }
